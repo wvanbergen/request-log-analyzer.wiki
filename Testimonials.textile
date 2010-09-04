@@ -2,14 +2,16 @@ We always appreciate it when we hear that someone is using our tool. Please cons
 
 h2. Some testimonials
 
-bq. This is a really excellent tool! Well done and thanks for sharing. Cheers, Mark
+bq. This is a really excellent tool! Well done and thanks for sharing. Cheers, *Mark*
 
-bq. It’s a great plugin! Aleco
+bq. It’s a great plugin! *Aleco*
 
-bq. I have discovered request-log-analyzer when looking for a way to monitor my Rails app. And I have to say I am very happy with it. Thank you very much for providing us with such tool. Best regards, Edmond
+bq. I have discovered request-log-analyzer when looking for a way to monitor my Rails app. And I have to say I am very happy with it. Thank you very much for providing us with such tool. Best regards, *Edmond*
 
-bq. wvanbergen's request-log-analyzer whilst searching github, how did I not know of this!? Kevin
+bq. wvanbergen's request-log-analyzer whilst searching github, how did I not know of this!? *Kevin*
 
-bq. Maybe you could mention the request log analyzer plugin: is very useful when using the Syslog format and has better formatted output than using just pl_analyze (refer to this one too). miloops
+bq. Maybe you could mention the request log analyzer plugin: is very useful when using the Syslog format and has better formatted output than using just pl_analyze (refer to this one too). *miloops*
 
-bq. Sample output — request-log-analyzer — GitHub looks really nice! RailsLove
+bq. Sample output — request-log-analyzer — GitHub looks really nice! *RailsLove*
+
+bq. What log analyzing tool do you use? I have found wvanbergen-request-log-analyzer to be pretty cool for that purpose. *Fernando Perez*
