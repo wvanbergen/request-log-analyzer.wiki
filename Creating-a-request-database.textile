@@ -4,7 +4,7 @@ RLA comes with an option to create an SQLite 3 database packed with all the data
 $ request-log-analyzer -d requests.db production.*.log
 </pre> 
 
-Because inserting the parsed information into the database consumes time, parsing will be slower than normal. However, the resulting database can be used for any number of queries, without having to re-parse to log file.
+Because inserting the parsed information into the database consumes time, parsing will be slower than normal. However, the resulting database can be used for any number of queries, without having to re-parse to log file. So when you have a complete database, downdrilling is really fast.
 
 h2. Database contents
 
@@ -26,7 +26,10 @@ h2. Running SQL queries on the database
 
 We are planning to develop a tool to easily query this database. For now, you can query the database by executing your own SQL queries.
 
-You can simply open the database with the @sqlite3@ command line tool: @$ sqlite3 requests.db@.<br />
+You can simply open the database with the @sqlite3@ command line tool:
+<pre>
+ $ sqlite3 requests.db
+</pre> 
 Use the command @.tables@ to see what tables are in the database. @.schema <tablename>@ will show what fields are in the tables. To get better readable output, issue the command @.mode columns@.
 
 h3. Example query: performance of XML requests
