@@ -81,7 +81,7 @@ Besides the default @rails@ file format, @rails_development@ exists as well. Thi
 $ request-log-analyzer --format rails_development --database requests.db log/development.log
 </pre>
 
-Now, the following tables will be available in your database as well:
+Note that parsing will be slower and the resulting database will be bigger, because more lines are parsed. When r-l-a has finished parsing, the following tables will be available in your request database as well:
 
 * *rendered_lines*: @render_file@ and @render_duration@.<br /> These lines contain benchmarks of the partial rendering.
 * *query_completed_lines*: @query_class@, @query_duration@ and @query_sql@.<br /> Benchmarks of executed SQL queries.
@@ -95,6 +95,6 @@ The following query will find the partials that have the slowest average render 
 SELECT render_file, COUNT(render_file) AS frequency, 
        AVG(render_duration) AS average_render_time 
   FROM rendered_lines 
- GROUP by render_file 
+ GROUP BY render_file 
  ORDER BY average_render_time DESC;
 </pre>
