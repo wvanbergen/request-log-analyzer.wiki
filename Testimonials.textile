@@ -2,6 +2,8 @@ We always appreciate it when we hear that someone is using our tool. Please cons
 
 h2. Some testimonials
 
+bq. I love it! Thanks for such a great tool. *Teej*
+
 bq. This is a really excellent tool! Well done and thanks for sharing. Cheers, *Mark*
 
 bq. It’s a great plugin! *Aleco*
