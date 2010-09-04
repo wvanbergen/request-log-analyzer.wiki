@@ -24,6 +24,6 @@ h2. Bigger features to add
 
 h2. Documentation additions
 
-* Creating a custom log file format.
-* Tailing a log file.
+* Wiki: Creating a custom log file format.
 * Internal design documentation in Wiki.
+* Improve RDoc comments in source files
