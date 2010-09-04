@@ -2,6 +2,7 @@
 
 h2. Topics
 
+ * [[Performance measurement basics]]: get introduced quickly to the performance measurement basics.
  * [[Basic usage]]: get a performance report using your request log files.
  * [[Configure logging]]: configure logging to get the best results out of r-l-a.
  * [[In-depth analysis]]: use command line options to drill down to the cause of the performance issues.
