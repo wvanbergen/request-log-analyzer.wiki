@@ -10,6 +10,7 @@ time. Different metrics are used (cumulative time, average time, blockers, DB ti
 
 
 h1. Usage
+
     Usage: ruby analyze.rb [FILE] [OPTION]
     Analyze the given log FILE with the given OPTION
     Example: ruby analyze.rb mongrel.log
