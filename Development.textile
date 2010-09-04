@@ -20,3 +20,8 @@ h2. Bigger features to add
 * Merb language file and report [is being worked on];
 * More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements);
 * Design and build a database query tool.
+
+h2. Documentation additions
+
+* Creating a custom log file format
+* Tailing a log file.
