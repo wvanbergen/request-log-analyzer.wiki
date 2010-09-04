@@ -24,10 +24,10 @@ If you want analyze multiple files (because of logrotate or multiple mongrel log
   --select <field> <value>   Only consider requests where <field> matches <value>.
   --reject <field> <value>   Only consider requests where <field> does not match <value>.
 </pre>
-Format currently only accepts rails or merb.
-After and before accept any date that is parsed by the Ruby Date.parse(string) function.
+<p>Format currently only accepts rails or merb.</p>
+<p>After and before accept any date that is parsed by the Ruby Date.parse(string) function.</p>
 
-Select and Reject have the same syntax and acccept the following flags:
+<p>Select and Reject have the same syntax and acccept the following flags:
 <pre>
   FIELD_NAME    EXAMPLE_VALUE
   controller    RssController
@@ -39,7 +39,7 @@ Select and Reject have the same syntax and acccept the following flags:
   status        200
   url           http://example.com/employee.xml 
 </pre>
-
+</p>
 
 
 
@@ -57,7 +57,7 @@ If you want rla to gather all the requests from a log file and store the complet
 </pre>
 This comes in handy when you manually want to do extensive down drilling on the requests in your log file.
 
-If you want your report to write to a file, instead of your terminal, use the --file option.
+If you want your report to write to a file, instead of your terminal, use the <code>--file</code> option.
 <pre>
   request-log-analyzer production.log --file report.txt
 </pre>
