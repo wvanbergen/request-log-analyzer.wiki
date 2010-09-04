@@ -1,4 +1,4 @@
-Request-log-analyzer (RLA) is a simple command line tool to analyze Merb and Rails log files. Its purpose is to find what actions are best candidates for optimization. 
+*Request-log-analyzer* (RLA) is a simple command line tool to analyze Merb and Rails log files. Its purpose is to find what actions are best candidates for optimization. 
 
 h2. Topics
 
