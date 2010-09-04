@@ -29,8 +29,8 @@ Request-log-analyzer supports many command line options that alter the behavior 
 |^{white-space:nowrap}. @--format@<br /> @-f@ | Specifies the specified log file format. This can be one of the predefined formats(currently: @rails@, @merb@), or can be a filename of a format definition class. Defaults to @rails@. |
 |^{white-space:nowrap}. @--after <date>@ | Only consider requests from @<date>@ or later. Accepts any date that "DateTime#parse":http://www.ruby-doc.org/core/classes/DateTime.html#M002825 understands. |
 |^{white-space:nowrap}. @--before <date>@ | Only consider requests before @<date>@. Accepts any date that "DateTime#parse":http://www.ruby-doc.org/core/classes/DateTime.html#M002825 understands. |
-|^{white-space:nowrap}. @--select <field> <value>@ | Only consider requests before for which @<field>@ is equal to @<value>@. Note that the comparison is case-sensitive and field names are usually in lowercase. You can include @--select@ multiple times and combine it with @--reject@. |
-|^{white-space:nowrap}. @--reject <field> <value>@ | The opposite of @--select@: only consider requests before for which @<field>@ is *not* equal to @<value>@. |
+|^{white-space:nowrap}. @--select <field> <value>@ | Only consider requests for which @<field>@ is equal to @<value>@. Note that the comparison is case-sensitive and field names are usually in lowercase. You can include @--select@ multiple times and combine it with @--reject@. |
+|^{white-space:nowrap}. @--reject <field> <value>@ | The opposite of @--select@: only consider requests for which @<field>@ is *not* equal to @<value>@. |
 |^{white-space:nowrap}. @--assume-correct-order@ | If this flag is set, r-l-a will not try to detect ordering problems in the log file. See [[Configure logging]] for more information about this flag. |
 
 h3. Examples
