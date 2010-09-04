@@ -1,6 +1,7 @@
 h2. Master
 
-Nothing yet!
+* @--silent@@ option implemented (Issue 46).
+* @--gets-memory-protection@ Includes a mixin to prevent Ruby gets from using huge amounts of memory when extremely long lines are encountered in the log (Issue 47).
 
 h2. Request-log-analyzer 1.6 release cycle
 
