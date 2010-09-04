@@ -5,3 +5,13 @@ h2. Query duration in milliseconds
 By default, MySQL reports the query and lock duration as whole seconds in the slow query log. To get a more detailed number for improved results, a patch is available that makes MySQL report the query duration as a floating point number in its log. Request-log-analyzer can parse these floating point numbers as well. 
 
 For more information about this patch, see the "MySQL performance blog":http://www.mysqlperformanceblog.com/2006/09/06/slow-query-log-analyzes-tools/ and "the patch itself":http://forge.mysql.com/projects/project.php?id=156 at MySQL forge.
+
+h2. Filtering SQL_NO_CACHE queries
+
+If you encounter queries like <code>SELECT !40032:SQL_NO_CACHE * FROM table;</code> in your slow query log, you probably use the mysqldump tool to create backups of your database. You probably do not want to include these queries in your reports. You can filter them out using the @--reject@ option:
+
+<pre>
+request-log-analyzer mysql_slow_queries.log --reject query /SQL_NO_CACHE/
+</pre>
+
+This will ignore all queries that include the @SQL_NO_CACHE@ keyword.
