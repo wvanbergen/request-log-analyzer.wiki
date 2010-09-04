@@ -20,4 +20,8 @@ bq. What log analyzing tool do you use? I have found wvanbergen-request-log-anal
 
 bq. Saw your flash talk at euruko. I use your request log analyzer from quite a while and it's just cool. Great job! Just wanted to drop you a line on that as I didn't manage to at euruko. *Stefan*
 
-bq. Request Log Analyzer, buena pinta #euruko *@Porras*
+bq. Request Log Analyzer, buena pinta *@Porras*
+
+bq. My tip: gem install request-log-analyzer *@Tapajos*
+
+bq. Request log analyzer looks nice at Euruko *@Pabloformoso* 
