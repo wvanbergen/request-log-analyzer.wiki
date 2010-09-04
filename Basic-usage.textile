@@ -13,7 +13,7 @@ $ request-log-analyzer production.*.log
 
 h3. Parsing from the standard input
 
-Request analyzer can also parse the standard input by using @-@ or @STDIN@ as filename. This is great in combination with the UNIX @tail -f@ command to parse information live, as it is written to the log file.
+Request-log-analyzer can also parse the standard input by using @-@ or @STDIN@ as filename. This is great in combination with the UNIX @tail -f@ command to parse information live, as it is written to the log file.
 
 <pre>
 $ tail -f production.log | request-log-analyzer -
