@@ -2,6 +2,12 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.2 release cycle
 
+h3. Version 1.2.8
+
+* Improved Apache log format. Can now handle any kind of Apache access log file format by providing the --apache-format commind line argument.
+* Allow FileFormats to be constructed dynamically (used for the Apache format implementation).
+* Refactored parameter passing during parsing to allow for more flexibility.
+
 h3. Version 1.2.7
 
 * Added Apache access log parser. To use, add @--format apache@ to your command line invocation
