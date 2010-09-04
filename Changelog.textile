@@ -1,5 +1,7 @@
 The following features have been added to request-log-analyzer since version 1.2.0:
 
+h2. Request-log-analyzer 1.2 release cycle
+
 h3. Version 1.2.5
 
 * Improved Merb log format parser
