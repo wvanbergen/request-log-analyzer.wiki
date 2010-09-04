@@ -4,11 +4,39 @@ RLA comes with an option to create an SQLite 3 database packed with all the data
 $ request-log-analyzer -d requests.db production.*.log
 </pre> 
 
-For every line type, a table will be created and every time such a line is parsed, a record will be inserted into this table. Every record will have a @request_id@ field that can be used to tie all the records belonging to the same requests together. Parsing the log files will take some more time. However, the resulting database can be used to run specific queries on to get really in-depth information about performance bottlenecks, without ever re-parsing the log files.
+Because inserting the parsed information into the database consumes time, parsing will be slower than normal. However, the resulting database can be used for any number of queries, without having to re-parse to log file.
 
-We are planning to develop a tool to easily query this database. For now, you can query the database by executing your own SQL queries.
+h2. Database contents
+
+The database will include the following generic tables:
+
+* *requests*: for every request, a record is inserted into this table. Use this table to combine the different lines that are parsed.
+* *warnings*: every warning is logged as a separate record in this table.
+
+For every line type that is defined in the file format, a table is created, using @<line_type>_lines@ as table name. For example, a table called *processing_lines* will be created for all "Processing ..." lines in Rails log files. This table contains the field @request_id@ to link to the request-record and @lineno@, which contains the line number on which the line was found in the log file. Moreover, for every value that is captured a field is created. 
+
+For the Rails log file format, the following tables are created:
+
+* *processing_lines*: @controller@, @action@, @format@, @ip@, @timestamp@ and @method@.
+* *cache_hit_lines*: <em>no values are parsed for this line type</em>.
+* *failed_lines*: @error@, @message@, @line@, @file@, and @stack_trace@.
+* *completed_lines*: @duration@, @view@, @db@, @status@ and @url@.
 
 h2. Running SQL queries on the database
 
+We are planning to develop a tool to easily query this database. For now, you can query the database by executing your own SQL queries.
+
 You can simply open the database with the @sqlite3@ command line tool: @$ sqlite3 requests.db@.<br />
 Use the command @.tables@ to see what tables are in the database. @.schema <tablename>@ will show what fields are in the tables.
+
+h3. Example queries
+
+The following query returns what actions are requested as XML, how often these actions are called, and the average and cumulative server time for these actions.
+<pre>
+SELECT p.controller || '#' || p.action AS action, COUNT(action), AVG(c.duration), SUM(c.duration)
+  FROM requests r 
+ INNER JOIN processing_lines p ON (r.id = p.request_id) 
+ INNER JOIN completed_lines c ON (r.id = c.request_id)
+ WHERE format = 'xml' 
+ GROUP BY action;
+</pre>
