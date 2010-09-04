@@ -34,7 +34,7 @@ Note that this example was shortened for your viewing pleasure.
 
 
       Top 10 most requested actions
-    /overview/:date/                                  : 19359 requests
+   /overview/:date/                                  : 19359 requests
     /overview/day/:date/                              : 6365 requests
     /overview/:date/set/                              : 5589 requests
     /overview/                                        : 3985 requests
