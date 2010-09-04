@@ -70,6 +70,39 @@ I can now use this file format by including the @--format@ command line option:
 request-log-analyzer --format floorplanner.rb production.log
 </pre>
 
+
+h2. Another custom file format example 
+
+Lets say you log a line every time a particular type of event happens, and that event may happen multiple times per request.  For example, every time you call a thrift service you log something like:
+
+<pre>
+Completed thrift call to fetch_user in 20ms
+</pre>
+
+or
+
+<pre>
+Completed thrift call to fetch_post in 16ms
+</pre>
+
+Where 'fetch_user' and 'fetch_post' are the names of the services.  You want to augment your analysis of rails logs to include analysis of which services were called, and how long they took.  Your custom file format might look like:
+
+<pre>
+class ThriftUsageFormat < RequestLogAnalyzer::FileFormat::Rails
+   line_definition :thrift_call do |line|
+      line.regexp = /Completed thrift call to ([\w\.]+) in (\d+)ms/
+      line.captures = [ { :name => :service_name, :type => :string },
+                        { :name => :thrift_call_duration, :type => :duration, :unit => :msec } ]
+   end
+
+   report(:append) do |analyze|
+     analyze.frequency :service_name, :title => "Number of thrift calls", :line_type => :thrift_call, :multiple => true
+     analyze.duration :thrift_call_duration, :title => "Duration of thrift calls", :category => :service_name, :multiple => true
+   end
+end
+</pre>
+
+
 h3. Using filters
 
 Bacause the account_type information is now parsed, I can use this information as a filter. For instance, I can create a performance report in which only requests by pro-account holders are considered:
