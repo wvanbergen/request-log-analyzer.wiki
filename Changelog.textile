@@ -1,6 +1,6 @@
 h2. Master
 
-Nothing yet!
+* First version of Postgresql support (We need more postgresql logs. Please help us out!)
 
 h2. Request-log-analyzer 1.5 release cycle
 
