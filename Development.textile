@@ -1,7 +1,13 @@
-If you would like to help out, fork the project! You can work on any of the Todo items below, or implement your own features. If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
+If you would like to help out, fork the project! If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
 
 * Look at the <a href="http://github.com/wvanbergen/request-log-analyzer/issues">issue tracker</a> for things to work on.
 * [[Design]] contains some general information about how the project is set up internally. This may help you get started. This file is also available in the repo.
 * RDoc documentation can be found on "http://wvanbergen.github.com/request-log-analyzer/":http://wvanbergen.github.com/request-log-analyzer/
-
 * See the [[Changelog]] to see what changed over the different releases of request-log-analyzer.
+
+If you want us to accept your patches, please make sure to:
+
+* *inform us* that you're working on something. This way we can keep track on what is happening and we can assist if needed.
+* *check* that *all current specs* are running correctly. Only change specs if it is required for your changes.
+* *add specs* for any new functionality. Otherwise, we may break it in the future.
+ 
