@@ -43,9 +43,9 @@ This will generate a report, similar to our [sample-ourput](http://wiki.github.c
 
 <h1>Output options</h1>
 <pre>
-  --boring, -b           Output reports without ASCII colors.
-  --database <filename>  Creates an SQLite3 database of all the parsed request information.
-  --debug                Print debug information while parsing.
+  --boring, -b               Output reports without ASCII colors."
+  --database <filename>, -d: Creates an SQLite3 database of all the parsed request information."
+  --debug                    Print debug information while parsing."
   --file <filename>          Output to file."
 </pre>
 
