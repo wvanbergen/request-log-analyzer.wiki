@@ -6,7 +6,7 @@ h2. Request-log-analyzer 1.5 release cycle
 
 h3. Version 1.5.2
 
-* Support parsing IPv6 IP address as well.
+* Support parsing IPv6 IP address as well. Thanks to "dissemble":http://github.com/dissemble for contributing the patch.
 * JRuby related fixes
 
 h3. Version 1.5.1
