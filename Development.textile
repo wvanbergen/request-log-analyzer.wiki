@@ -1,15 +1,15 @@
 If you would like to help out, fork the project! You can work on any of the Todo items below, or implement your own features. If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me at willem AT vanbergen DOT org.
 
-h2. TODO for release
+h2. Smaller TODO items
 
-* Dull version with only ASCII characters
+* Dull version with only ASCII characters that is more compatible.
 * Use autoload / const_missing to load aggregators and filters
-* Refactor the way report definitions are written [working on it]
+* Refactor the way report definitions are written
 * Easy way to alter functionality by language file (subclasses / const_missing)
 * Refactor timestamp handling
+
+h2. Bigger features to add
+
 * Merb language file and report
-
-h2. Feature requests
-
 * More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements)
 * Build a database query tool
