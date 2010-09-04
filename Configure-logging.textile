@@ -13,7 +13,7 @@ Completed in 567ms...
 
 In this example, what action was completed in 100ms, and what action in 567 ms? We can never be sure.
 
-h3. Request-log-analyzer's default behavior
+h3. Request-log-analyzer's detection mechanism
 
 Request-log-analyzer tries to detect this situation. If such a situation is detected, a warning will be issued to inform you about the situation. Moreover, request-log-analyzer will discard both request, as it cannot be sure what information belongs to what request. This will prevent  invalid data creeping into the reports for a large part, but it will not always work. In some edge cases this detection mechanism will discard too little information
 
