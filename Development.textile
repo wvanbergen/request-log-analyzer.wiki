@@ -1,10 +1,10 @@
 If you would like to help out, fork the project! You can work on any of the Todo items below, or implement your own features. If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
 
-The <a href="http://github.com/wvanbergen/request-log-analyzer/tree/master/DESIGN">DESIGN</a> file contains some general information about how the project is set up internally. This may help you get started.
+* <a href="http://github.com/wvanbergen/request-log-analyzer/tree/master/DESIGN">DESIGN</a> contains some general information about how the project is set up internally. This may help you get started.
+* RDoc documentation can be found on "http://wvanbergen.github.com/request-log-analyzer/":http://wvanbergen.github.com/request-log-analyzer/
 
 h2. Smaller TODO items
 
-* Adjust <code>--boring</code> version with only ASCII characters so that it is more compatible;
 * Use autoload / const_missing to load aggregators and filters;
 * Refactor the way report definitions are written;
 * Easy way to alter functionality by language file (using subclasses);
@@ -21,7 +21,6 @@ h2. Bigger features to add
 * More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements); [partially done]
 * Design and build a database query tool.
 * Speed! Speed! As faster is always better.
-* Output object that will replace the current File and STDOUT output objects. This will enable easier report output and things as SVG and HTML output.
 
 h2. Documentation additions
 
