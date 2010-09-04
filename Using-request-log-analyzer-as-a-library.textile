@@ -1,0 +1,7 @@
+Instead of using request-log-analyzer as a command line tool, you can also use it as a library and integrate it into other Ruby applications. Contact us for more information about the API.
+
+h2. API stability
+
+At this moment, we only offer a "best effort" guarantee for API stability. If your product uses request-log-analyzer's API and is used by a lot of people, you can consider submitting a spec that tests the integration between your application and request-log-analyzer. See the "Munin integration spec":http://github.com/wvanbergen/request-log-analyzer/blob/master/spec/integration/munin_plugins_rails_spec.rb and the "Scout integration spec":http://github.com/wvanbergen/request-log-analyzer/blob/master/spec/integration/scout_spec.rb for inspiration.
+
+During development, we will do our best to keep these specs from failing to ensure that the integration keeps working as intended. If we really want to change something that will break the integration, we  can give you a heads-up beforehand.
