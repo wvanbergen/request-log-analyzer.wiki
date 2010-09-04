@@ -2,7 +2,7 @@ Before you can start with this tool, you should know the basics of performance m
 
 h2. Performance metrics
 
-*Requests / second*
+*Requests / second* is the amount of requests that can be handled within a second. The bigger this number is, the better. It is the most well-known performance metric for web applications, but it isn't without "criticism":http://www.therailsway.com/2009/1/6/requests-per-second .
 
 *Average request time*
 
