@@ -46,16 +46,22 @@ If you are running a multiple machine stack, you could also take a look at the s
 
 SyslogLogger is a Logger replacement that logs to syslog. It is almost drop-in with a few caveats. You can add SyslogLogger to your Rails production environment to aggregate logs between multiple machines. A nice benefit of using the Syslogger is that it automatically groups each request and even adds the PID of the mongrel to the log file.
 
-h2.Tweaking rails logging
+h2. Tweaking default Rails logging
 A rails application will by default log the basics that RLA can work with just fine.
 But if you want some more information, the best you can do is tweak rails a little.
 For example I want to see fragment caching in production.
 
-If you have rails froze in vendor, you open the following file: <code>vendor/rails/actionpack/lib/action_controller/caching/fragments.rb</code>
+If you have rails froze in vendor, you open the following file: 
+
+<code>vendor/rails/actionpack/lib/action_controller/caching/fragments.rb</code>
+
 Look for the <i>read_fragment</i> function. Replace
 <code>self.class.benchmark "Cached fragment hit: #{key}" do</code>
+
 with
+
 <code>self.class.benchmark("Cached fragment hit: #{key}", Logger::INFO) do</code>
+
 to enable it during production.
 
 If you do not have rails frozen, make a copy of the fragments.rb file and put it in your config/initializers/folder. Apply any tweaks to this mixin.
