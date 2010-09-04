@@ -20,7 +20,7 @@ If you haven't changed your logging format, it usually is "common" or "combined"
 
 h2. Enabling performance analysis
 
-By default, Apache does not include the request duration in the access log. To do performance analysis, this data is required. Fortunately, the request duration in milliseconds can easily be added by adding the %D directive to the format string in your Apache configuration:
+By default, Apache does not include the request duration in the access log. To do performance analysis, this data is required. Fortunately, the request duration in microseconds can easily be added by adding the %D directive to the format string in your Apache configuration:
 
 <pre>
   CustomLog logs/access_log "%h %l %u %t \"%r\" %>s %b %D"
