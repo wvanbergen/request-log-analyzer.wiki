@@ -12,7 +12,7 @@ h2. Smaller TODO items
 * Make usage output terminal width-aware;
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
 * Include rdoc documentation in gem.
-* Check out why some filters do not work on some keys (format, ip, et cetera).
+* Check out why some filters do not work on some keys (format, ip, status et cetera).
 
 h2. Bigger features to add
 
