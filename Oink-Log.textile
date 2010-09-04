@@ -1,0 +1,5 @@
+Request-log-analyzer can parse Rails log files containing memory information added by the "Oink":http://github.com/noahd1/oink plugin by passing the @--format oink@ command line option.
+
+<pre>
+request-log-analyzer --format oink log/production.log
+</pre>
