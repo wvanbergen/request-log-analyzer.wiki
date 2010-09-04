@@ -2,8 +2,10 @@ Request-log-analyzer support custom log file formats that can easily be specifie
 
 h2. Running request-log-analyzer with your own format file
 
-Run request-log-analyzer with the --format (or -f) argument to specify your own log format file:
+Run request-log-analyzer with the <code>--format</code> (or <code>-f</code>) argument to specify your own log format file:
 
-<code>
+<pre>
 $ request-log-analyzer production.log --format my_format.rb
-</code>
+</pre>
+
+h2. Writing your own log file format
