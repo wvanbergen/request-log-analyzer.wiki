@@ -9,11 +9,13 @@ h2. Smaller TODO items
 * Refactor the way report definitions are written;
 * Easy way to alter functionality by language file (using subclasses);
 * Refactor timestamp handling;
-* Make usage output terminal width-aware
+* Make usage output terminal width-aware;
+* Handle parse warnings while using <code>--assume-correct-order</code> better;
 * Include rdoc documentation in gem.
 
 h2. Bigger features to add
 
-* Merb language file and report [is being worked on]
-* More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements)
-* Build a database query tool
+* Use database as request source in pipeline;
+* Merb language file and report [is being worked on];
+* More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements);
+* Design and build a database query tool.
