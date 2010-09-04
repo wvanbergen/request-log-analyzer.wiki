@@ -1,8 +1,9 @@
 The following features have been added to request-log-analyzer since version 1.2.0:
 
-h2. Request-log-analyzer 1.3 release cycle
+h2. Request-log-analyzer 1.4 release cycle
 
-h3. HEAD
+h3. Version 1.4.0
+
 * Initial version of request-log-analyzer API.
 * Added standard deviation to duration and traffic reports.
 * Added @--report-amount <n>@ to define the number of entries in the table in the report. Use @all@ to specify that all entries should be included. The default value is 20
@@ -14,6 +15,8 @@ h3. HEAD
 ** @--rails-format all@ will parse every known line type.
 ** @--rails-format minimal,failure@ will parse the minimal lines and exceptions. Use a comma-separated list like this. to define your own line set.
 * Significantly improved the test coverage of the Rails log format.
+
+h2. Request-log-analyzer 1.3 release cycle
 
 h3. Version 1.3.7
 
