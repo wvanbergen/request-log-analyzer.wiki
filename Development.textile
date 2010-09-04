@@ -7,7 +7,6 @@ h2. Smaller TODO items
 
 * Fix line numbers when parsing multiple files. Include source file names?
 * Add infrastructure to parse hashes (like the Params line).
-* Add specs for Summarizer and Tracker classes.
 * Add specs for subclassing FileFormats.
 
 h2. Bigger features to add
