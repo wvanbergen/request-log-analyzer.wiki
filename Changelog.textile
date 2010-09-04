@@ -1,4 +1,4 @@
-bq. *Warning: faulty 4.0.1 release.* You may have installed version 4.0.1, which was available for a limited amount of time due to an error. Version 4.0.1 is the exact same release as version 1.4.1. You should uninstall this version: @gem uninstall request-log-analyzer -v 4.0.1@ and install version 1.4.1 instead (@gem install request-log-analyzer -v 1.4.1@).
+bq. *Warning: faulty 4.0.1 release.* You may have installed version 4.0.1, which was available for a limited amount of time due to an error. Version 4.0.1 is the exact same release as version 1.4.1. You should uninstall this version (@gem uninstall request-log-analyzer -v 4.0.1@) and install version 1.4.1 instead (@gem install request-log-analyzer -v 1.4.1@).
 
 The following features have been added to request-log-analyzer since version 1.2.0:
 
