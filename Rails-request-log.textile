@@ -1,3 +1,5 @@
+The Rails request log is the default file format for request-log-analyzer.
+
 h2. Specifying log lines to parse
 
 The @--rails-format <format identifier>@ command line option can be used to specify what lines should be parsed. The less line types are considered, the faster the parsing will be. On the other hand, the report will be sparser because there will be less information available.
@@ -9,6 +11,8 @@ h3. Common sets of line to parse
 | *production* | Parse exceptions and cache hit lines besides the _minimal_ lines  |
 | *development* | Parse exceptions, SQL queries, partial renderings besides the _minimal_ lines  |
 | *all* | Parse every supported line type (see below)  |
+
+If no @--rails-format@ command line option is given, the parser will use the *production* set of lines.
 
 h3. All parsable lines
 
