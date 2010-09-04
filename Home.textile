@@ -2,6 +2,17 @@
 
 Send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc.
 
+h2. Installation
+
+To install request-log-analyzer on your computer:
+
+<pre>
+$ sudo gem install request-log-analyzer
+</pre>
+
+Or, install the gem from the GitHub gem server instead: <br />
+@$ sudo gem install wvanbergen-request-log-analyzer -s http://gems.github.com@
+
 h2. Topics
 
  * [[Performance measurement basics]]: get introduced quickly to the performance measurement basics.
