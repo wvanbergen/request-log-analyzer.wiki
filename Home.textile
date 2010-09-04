@@ -2,6 +2,7 @@
 
 h2. Topics
 
+ * [[Basic usage]]: get a performance report using your request log files.
  * [[Configure logging]]: configure logging to get the best results out of RLA
  * [[In-depth analysis]]: use command line options to drill down to the cause of the performance issues.
  * [[Creating a request database]]: create an SQLite 3 database with all parsed request information and perform anlyses using SQL queries.
