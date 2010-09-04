@@ -4,7 +4,8 @@ If you would like to help out, fork the project! You can work on any of the Todo
 
 h2. TODO
 
- - Dull version with only ASCII characters
- - Refactor the way language definitions are written
- - More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements)
- - Merb language file and report
+* Dull version with only ASCII characters
+* Refactor the way language definitions are written
+* More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements)
+* Merb language file and report
+* Build a database query tool
