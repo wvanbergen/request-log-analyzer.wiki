@@ -36,3 +36,9 @@ RssController#index.rss [GET]  ┃     19 hits (0.3%)  ┃
 </pre>
 
 This explains a lot. When the RssController is hit, and we have a cache hit, there is no problem. But when we do not have a cache hit (7712 times) the regeneration of the rss feed is extremely slow. This does not show up in the initial request-log-analyzer run, as the average execution time of the total is pretty quick (0.65s).
+
+After having deployed a fix of this slow behavior, I wanted to know if my fix had the desired effect. This can easily be done by running the same command again, but now with an included <code>--after</code> option so that only requests after the fix date (say 2009-01-10) are considered:
+
+<pre>
+request-log-analyzer ./app.log --select controller RssController --after 2009-01-10
+</pre>
