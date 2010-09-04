@@ -25,11 +25,26 @@ h1. Example
 Note that this example was shortened for your viewing pleasure.
 
     Rails log analyzer, by Willem 'Gadget' van Bergen / Bart ten Brinke
-
     Processing all log lines...
-
     Successfully analyzed 58908 requests from log file
 
     Timestamp first request: 2008-07-13T06:25:58+00:00
     Timestamp last request:  2008-07-20T06:18:53+00:00
     Total time analyzed: 7 days
+
+
+    Top 10 most requested actions
+    /overview/:date/                                  : 19359 requests
+    /overview/day/:date/                              : 6365 requests
+    /overview/:date/set/                              : 5589 requests
+    /overview/                                        : 3985 requests
+    /clients/:id/                                     : 1976 requests
+    ........
+
+    Top 10 actions by time - cumulative
+    /overview/:date/                                  :   9044.582s [19359 requests]
+    /overview/                                        :   8478.767s [3985 requests]
+    /overview/:date/set/                              :   3309.041s [5589 requests]
+    /clients/:id/products/:id/                        :   1479.911s [924 requests]
+    /clients/:id/                                     :    750.080s [1976 requests]
+    ........
