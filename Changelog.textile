@@ -4,6 +4,10 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.4 release cycle
 
+h3. Master
+* Mailhost now configurable + real SMTP server test (via mailtrap)
+* Basic MySQL slow query log support
+
 h3. Version 1.4.2
 
 * Added correct content-type to emails sent via the @--mail@ option.
