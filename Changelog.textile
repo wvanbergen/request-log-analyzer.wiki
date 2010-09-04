@@ -1,9 +1,11 @@
 h2. Request-log-analyzer 1.4 release cycle
 
 h3. Master
-* Mailhost now configurable 
-* Mailtrap SMTP server to test emailing
-* Basic MySQL slow query log support (thanks to bartzon)
+
+* Added a [[MySQL slow query log]] parser (@--format mysql@). <br />
+Thanks "Bart Zonneveld":http://github.com/bartzon for contributing this functionality.
+* Mail host now configurable. Use @--mailhost <server>@  to specify this
+* Added specs to test mailing functionality using a mock SMTP server (mailtrap)
 
 h3. Version 1.4.2
 
