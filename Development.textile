@@ -1,0 +1,10 @@
+h2. Helping out
+
+If you would like to help out, fork the project! You can work on any of the Todo items below, or implement your own features. If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me at willem AT vanbergen DOT org.
+
+h2. TODO
+
+ - Dull version with only ASCII characters
+ - Refactor the way language definitions are written
+ - More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements)
+ - Merb language file and report
