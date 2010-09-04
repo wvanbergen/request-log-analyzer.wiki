@@ -4,6 +4,10 @@ Nothing yet!
 
 h2. Request-log-analyzer 1.6 release cycle
 
+h3. Version 1.6.4
+
+* Fixed a bug that disallowed line definition names that are also methods names of the Object class.
+
 h3. Version 1.6.3
 
 * Initial support for Rails 3 logs. Add @--format rails3@ to your command line if auto-detection fails. <br />
