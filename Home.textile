@@ -2,6 +2,8 @@
 
 Use the "issues tracker":http://github.com/wvanbergen/request-log-analyzer/issues, or send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc. Or, read some [[Testimonials]] of our users and send one in yourself!
 
+Willem van Bergen - Bart ten Brinke
+
 h2. Installation
 
 Use RubyGems to install request-log-analyzer on your computer:
