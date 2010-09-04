@@ -2,9 +2,9 @@ RLA is set up like a simple pipe and filter system.
 
 This allows you to easily add extra reports, filters and outputs.
 <pre>
-                           -> Aggregator  (database)
 Source -> Filter -> Filter -> Aggregator  (summary report)  -> Output
-                           -> Aggregator  (...)
+                          -> Aggregator  (database)
+                          -> Aggregator  (...)
 </pre>
 When the pipeline has been constructed, we Start chunk producer (source) and push requests through pipeline.
 
