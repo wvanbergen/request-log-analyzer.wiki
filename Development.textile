@@ -23,6 +23,7 @@ h2. Contributors
 
 A big thanks to the following people who submitted patches:
 
+* "Bart Zonneveld":http://github.com/bartzon
 * "ngmoco / Ashley Martens":http://github.com/ngmoco
 * "Brent Faulkner":http://github.com/sbfaulkner
 * "Scout.com / James Edward Gray II":http://github.com/JEG2
