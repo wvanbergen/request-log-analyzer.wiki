@@ -26,13 +26,13 @@ No hit    ┃   7712 hits (29.8%) ┃░░░░░░░░░░░░░░�
 
 Request duration - top 20 by cumulative time ┃    Hits ┃      Sum. |      Avg.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-RssController#fresh.html [GET]           ┃   25840 ┃ 16883.51s ┃     0.65s
-RssController#fresh.rss [GET]            ┃      19 ┃    44.67s ┃     2.35s
+RssController#index.html [GET]               ┃   25840 ┃ 16883.51s ┃     0.65s
+RssController#index.rss [GET]                ┃      19 ┃    44.67s ┃     2.35s
 
 Process blockers (> 1 sec duration)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-RssController#fresh.html [GET] ┃   7172 hits (99.7%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-RssController#fresh.rss [GET]  ┃     19 hits (0.3%)  ┃
+RssController#index.html [GET] ┃   7172 hits (99.7%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+RssController#index.rss [GET]  ┃     19 hits (0.3%)  ┃
 </pre>
 
 This explains a lot. When the RssController is hit, and we have a cache hit, there is no problem. But when we do not have a cache hit (7712) the regeneration of the cache is extremely slow. This does not show up in the initial request-log-analyzer run, as the average execution time of the total is pretty quick (0.65s).
