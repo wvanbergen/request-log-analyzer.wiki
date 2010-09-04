@@ -1,3 +1,8 @@
-Munin can use request-log-analyzer to analyze and report on any running application.
+Munin can use request-log-analyzer to analyze and report on any running application. Some sample graphs:
 
-Moved to: "http://github.com/barttenbrinke/munin-plugins-rails/":http://github.com/barttenbrinke/munin-plugins-rails/
+<img src="http://barttenbrinke.github.com/munin-plugins-rails/images/request_duration-day.png" alt="Request duration" />
+
+<img src="http://barttenbrinke.github.com/munin-plugins-rails/images/rails_view_render_time-day.png" alt="Request duration" />
+
+* "More information, examples and graphs":http://barttenbrinke.github.com/munin-plugins-rails/
+* The Munin plugin is "developed as a separate project":http://github.com/barttenbrinke/munin-plugins-rails/
