@@ -10,8 +10,10 @@ Use RubyGems to install request-log-analyzer on your computer:
 $ sudo gem install request-log-analyzer
 </pre>
 
-Alternatively, install the gem from the GitHub gem server instead: <br />
-@$ sudo gem install wvanbergen-request-log-analyzer -s http://gems.github.com@
+Alternatively, install the gem from the GitHub gem server instead:
+<pre>
+$ sudo gem install wvanbergen-request-log-analyzer -s http://gems.github.com
+</pre>
 
 h2. Topics
 
