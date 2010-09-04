@@ -49,3 +49,5 @@ bq. Before you decide to invest in a commercial performance monitor, make sure y
 bq. I've just seen the power of wvanbergen's request-log-analyzer. Hello new app idea! "@ryanbigg":http://twitter.com/ryanbigg
 
 bq. Ruby on Rails’ log analyzer. It really is better and better. With munin scripts. "Édouard Brière":http://tumblr.nanalegumene.net/post/202003467/request-log-analyzer-1-4-0
+
+bq. wow, really impressed by request-log-ananlyzer [sic]. thanks @alloy for pointing it to me. "Matt Aimonetti":http://twitter.com/merbist/status/5402057689
