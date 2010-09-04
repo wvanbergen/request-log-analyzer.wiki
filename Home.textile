@@ -10,6 +10,7 @@ h2. Supported file formats
 | [[Rails request log]] | @--format rails@, or use @--rails-format <format>@ for more parsing options |
 | [[Merb request log]] | @--format merb@ |
 | "Rack CommonLogger log":http://wiki.github.com/wvanbergen/request-log-analyzer/apache-access-log#rack | @--format rack@ |
+| [[Delajed::Job log]] | @--format delayed_job@ |
 | [[Apache access log]] | @--apache-format <format string>@ |
 | [[Amazon S3 access log]] | @--format amazon_s3@ |
 | [[MySQL slow query log]] | @--format mysql@ |
