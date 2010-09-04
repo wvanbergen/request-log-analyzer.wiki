@@ -3,8 +3,9 @@ If you would like to help out, fork the project! You can work on any of the Todo
 h2. TODO for release
 
 * Dull version with only ASCII characters
+* Use autoload / const_missing to load aggregators and filters
 * Refactor the way report definitions are written [working on it]
-* Easy way to alter functionality by language file (subclasses?)
+* Easy way to alter functionality by language file (subclasses / const_missing)
 * Refactor timestamp handling
 * Merb language file and report
 
