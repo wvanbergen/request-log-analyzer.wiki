@@ -1,7 +1,7 @@
 h2. Master
 
 * @--silent@ option implemented. No output is given when this option is used. Ideal for cron job usage (Issue 46).
-* @--gets-memory-protection@ Includes a mixin to prevent Ruby gets from using huge amounts of memory when extremely long lines are encountered in the log (Issue 47).
+* @--gets-memory-protection@ Includes a mixin to prevent Ruby gets from using huge amounts of memory when extremely long lines are encountered in a log (Issue 47).
 
 h2. Request-log-analyzer 1.6 release cycle
 
