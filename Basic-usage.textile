@@ -10,7 +10,7 @@ Input options:
 
 Output options:
   --boring, -b               Output reports without ASCII colors.
-  --database <filename>, -d: Creates an SQLite3 database of all the parsed request information.
+  --database <filename>: Creates an SQLite3 database of all the parsed request information.
   --debug                    Print debug information while parsing.
 
 Examples:
