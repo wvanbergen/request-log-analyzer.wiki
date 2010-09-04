@@ -29,3 +29,5 @@ bq. Request log analyzer looks nice at Euruko *@Pabloformoso*
 bq. best rails tool this week - request-log-analyzer *@rolfb*
 
 bq. Great tool to analyze your Rails/Merb log files to give you performance stats *@joelmoss*
+
+bq. Cool. Thanks! Using rla now to analyze my 2.5GB of log files. I'm impressed: constant 5MB memory usage and beautiful output. *@narnach*
