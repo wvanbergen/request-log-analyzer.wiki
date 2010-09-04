@@ -50,7 +50,7 @@ Sweet succuss :)!
 Rails action cache hits
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Cache hit ┃  889 hits (72.3%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-No hit    ┃   340 hits (27.7%) ┃░░░░░░░░░░░░░░░░
+No hit    ┃   340 hits (27.7%)┃░░░░░░░░░░░░░░░░
 
 Request duration - top 20 by cumulative time ┃    Hits ┃      Sum. |      Avg.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
