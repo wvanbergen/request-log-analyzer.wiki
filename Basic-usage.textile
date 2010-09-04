@@ -55,6 +55,9 @@ The following options determine the output of request-log-analyzer.
 |_. Command line option |_. Explanation and default value |
 |^{white-space:nowrap}. @--output <format>@<br /> @-o <format>@ | Use the given format to format the report. Supported are @FixedWidth@ (default) and @HTML@ |
 |^{white-space:nowrap}. @--file <filename>@ | Writes the report to the specified filename. No colors will be used (@--boring@ will be set implicitely). |
+|^{white-space:nowrap}. @--mail <emailaddress>@ | Send the result to this email address. |
+|^{white-space:nowrap}. @--mailhost <server>@ | The host to send the email to. Defaults to localhost. |
+|^{white-space:nowrap}. @--dump <filename>@ | Export results as YAML. |
 |^{white-space:nowrap}. @--boring@<br /> @-b@ | Only ASCII characters without coloring will be used in the output if this flag is set. Set this flag if your terminal application does not support Bash style colors. |
 |^{white-space:nowrap}. @--debug@ | Debug information will be printed during parsing if this flag is set. This can be used to detect problems. |
 |^{white-space:nowrap}. @--database <filename>@ <br />@-d <filename>@ | Create an SQLite 3 database @<filename>@ with all parsed information. See [[Creating a request database]] for more information on this topic and how to run queries on the resulting database file.  |
