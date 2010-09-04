@@ -8,4 +8,6 @@ Run request-log-analyzer with the <code>--format</code> (or <code>-f</code>) arg
 $ request-log-analyzer production.log --format my_format.rb
 </pre>
 
+Request-log-analyzer expects the file @my_format.rb@ to define the class @MyFormat@, as a subclass of @RequestLogAnalyzer::FileFormat@.
+
 h2. Writing your own log file format
