@@ -49,7 +49,7 @@ The result will look something like this:
 | ProjectsController#index |>. 12 |>. 2.740 |>. 32.114 |
 | ... |>. ... |>. ... |>. ... |
 
-h3. Example query: cache performance
+h3. Example query: cache hit frequency
 
 The following query will determine how many requests can be served from cache. All my cached pages are actions of the @CachedPageController@.
 
