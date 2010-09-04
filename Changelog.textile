@@ -1,7 +1,10 @@
 The following features have been added to request-log-analyzer since version 1.2.0:
 
-h2. Upcoming version
+h2. Request-log-analyzer 1.3 release cycle
 
+h3. Version 1.3.0
+
+* E-mail option to automatically send you reports: add <code>--email my@address.com</code> to your command line.
 * Allow other database connections than SQLite3 by passing a connection string to the @--database@ command line option. Examples:
 ** SQLite3 file database: @--database filename.db@ (as before)
 ** Connection URI: <code>--database postgresql://rla:rla@localhost/requests</code>
@@ -11,11 +14,6 @@ h2. Upcoming version
 * Added an IRB console to inspect a request database just like Rails's @script/console@. Run with <br />@request-log-analyzer console -d <connection string>@
 
 h2. Request-log-analyzer 1.2 release cycle
-
-h3. Master
-
-* Mail option to automatically send you reports
-* Major speed improvement when parsing logs
 
 h3. Version 1.2.9
 
