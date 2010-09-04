@@ -39,13 +39,13 @@ h2. Topics
  * [[Creating a request database]]: create an SQLite 3 database with all parsed request information and perform analyses using SQL queries.
  * [[Creating your own file format definition]]: gear the log analyzer towards your application and get more detailed results
 
+h3. Integration with third-party tools
+
+ * As a [[Scout]] plugin
+ * As a [[Munin]] plugin
+
 h2. Additional information
 
  * Check out the [[Development]] page if you want to help out on this project.
  * The [[Changelog]] documents what has changed over the different releases.
  * <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">Willem's blog posts</a> on request-log-analyzer (may be somewhat dated)
-
-h2. Integrate request-log-analyzer with third-party tools
-
- * [[Scout]]
- * [[Munin]]
