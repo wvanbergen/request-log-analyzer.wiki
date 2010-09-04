@@ -24,8 +24,9 @@ If you want analyze multiple files (because of logrotate or multiple mongrel log
   --select <field> <value>   Only consider requests where <field> matches <value>.
   --reject <field> <value>   Only consider requests where <field> does not match <value>.
 </pre>
-
+Format currently only accepts rails or merb.
 After and before accept any date that is parsed by the Ruby Date.parse(string) function.
+
 Select and Reject have the same syntax and acccept the following flags:
 <pre>
   FIELD_NAME    EXAMPLE_VALUE
@@ -47,12 +48,17 @@ Select and Reject have the same syntax and acccept the following flags:
   --boring, -b           Output reports without ASCII colors.
   --database <filename>  Creates an SQLite3 database of all the parsed request information.
   --debug                Print debug information while parsing.
+  --file <filename>          Output to file."
 </pre>
-
-<h1>Examples</h1>
 
 If you want rla to gather all the requests from a log file and store the complete requests into an sqlite database.
 <pre>
   request-log-analyzer -d requests.db production.log
 </pre>
 This comes in handy when you manually want to do extensive down drilling on the requests in your log file.
+
+If you want your report to write to a file, instead of your terminal, use the --file option.
+<pre>
+  request-log-analyzer production.log --file report.txt
+</pre>
+Note that files do not include ASCII coloring.
