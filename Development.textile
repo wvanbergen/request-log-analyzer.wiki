@@ -13,7 +13,8 @@ h2. Smaller TODO items
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
 * Remove old branches from github.
 * Include rdoc documentation in gem.
-* Check out why some filters do not work on some keys (format, ip, status et cetera).
+* Fix filters for status en format == html.
+* Add specs for Summarizer and Tracker classes.
 
 h2. Bigger features to add
 
