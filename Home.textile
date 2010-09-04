@@ -1,8 +1,17 @@
-*Request-log-analyzer* (r-l-a) is a simple command line tool to analyze Merb and Rails log files. Its purpose is to find what actions are best candidates for optimization. It parses the provided log files and aggregates the parsed information to build a performance report. See [[Sample output]] for an example of this report.
+*Request-log-analyzer* (r-l-a) is a command line tool to analyze request log files. Its purpose is to find what requests are best candidates for optimization. It parses the provided log files and aggregates the parsed information to build a performance report. See [[Sample output]] for an example of this report.
 
 Use the "issues tracker":http://github.com/wvanbergen/request-log-analyzer/issues, or send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc. Or, read some [[Testimonials]] of our users and send one in yourself!
 
 Willem van Bergen - Bart ten Brinke
+
+h2. Supported file formats
+
+ * Rails log files for both the production (@--format rails) and development (@--format rails_development@) environment.
+ * Merb log files (@--format merb@)
+ * [[Apache access log]] files (@--apache-format <format string>@)
+ * [[Amazon S3 access log]] files (@--format amazon_s3@)
+
+Moreover, you can easily create your own file formats easily or adapt one of the out-of-the-box formats for your own needs. See [[Creating your own file format definition]] for more information and instructions.
 
 h2. Installation
 
