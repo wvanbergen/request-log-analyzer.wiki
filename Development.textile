@@ -5,18 +5,18 @@ If you would like to help out, fork the project! You can work on any of the Todo
 
 h2. Smaller TODO items
 
-* Refactor the way report definitions are written?
-* Easy way to alter functionality by language file (using subclasses)?
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
-* Fix line numbers when parsing multiple files
+* Fix line numbers when parsing multiple files.
+* Add infrastructure to parse hashes (like the Params line).
 * Add specs for Summarizer and Tracker classes.
 * Add specs for subclassing FileFormats.
 
 h2. Bigger features to add
 
+* Redesign the way report definitions are written?
+* Format-specific functionality, by autoloading subclasses in the fileformat's namespace?
 * Use database as request source in pipeline;
 * Merb language file and report [is being worked on];
-* More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements); [partially done]
 * Design and build a database query tool.
 * Speed! Speed! As faster is always better.
 
