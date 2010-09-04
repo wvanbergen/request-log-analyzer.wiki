@@ -2,12 +2,30 @@ h2. Specifying log lines to parse
 
 The @--rails-format <format identifier>@ command line option can be used to specify what lines should be parsed. The less line types are considered, the faster the parsing will be. On the other hand, the report will be sparser because there will be less information available.
 
-|_. Identifier |_. Explanation |
+h3. Common sets of line to parse
+
+|_. Set name |_. Explanation |
 | *minimal* | Only parse the "Processing ..." and "Completed in ..." lines |
 | *production* | Parse exceptions and cache hit lines besides the _minimal_ lines  |
 | *development* | Parse exceptions, SQL queries, partial renderings besides the _minimal_ lines  |
+| *all* | Parse every supported line type (see below)  |
 
-You can also specify the lines yourself using a comma separated list: <br />
-@--rails_format minimal,failure@
+h3. All parsable lines
+
+You can also specify the lines to parse yourself using a comma separated list. You can also include set names as mentioned above in this list, e.g.: @--rails_format minimal,failure,rendered@. The following lines types are supported:
+
+|_. Line type |_. Explanation |
+| *processing* | The header line of each request in your log |
+| *completed* | The footer line of each request in your log |
+| *failure* | The line that shows up when an (unhandled) exception occurs. |
+| *cache_hit* | Occurs when a request is served from the action cache |
+| *parameters* | The line with all the request parameters |
+| *rendered* | A rendered partial (by default, occurs only in the _development_ log) |
+| *query_executed* | An executed SQL query (by default, occurs only in the _development_ log) |
+| *query_cached* | An executed SQL query (by default, occurs only in the _development_ log) |
+
+Note that you should specify at least a header line and a footer line so r-l-a knows when a new requests starts in your log. Therefore, you should always include *processing* and *completed* (= *minimal*) in your line list.
 
 h2. Configuring the logger
+
+To get the best results out of the Rails format parser, logging must be set up correctly. See [[Configure logging]] for more information on tuning the Rails logger.
