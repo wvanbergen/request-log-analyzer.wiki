@@ -1,0 +1,38 @@
+A basic run of the request log analyzer will give you a good starting point of things that need to be optimized. But when all the major problems have been removed from you application and you are generating some real traffic, you really want to have a more in depth look in the requests.
+
+In the future, requests-log-analyzer will have an interactive console that will allow you to do just that, using an SQLite database. In the meantime, the --select and --reject options can help you get a lot of insight.
+
+Read on for some real world examples of the power of the request-log-analyzer.
+
+<h1>Example 1: The cached process blocker</h1>
+As allways, I started analyzing the application using the following command:
+<pre>
+request-log-analyzer ./app.log
+</pre>
+
+Everything was pretty normal, except our RssController was showing in the ProcessBlocker list. This is weird, as normally slow requests will show up in other lists as well, but this time it only showed up in the processblocker list. To get some more information, we will start to drill down using the request-log-analyzer. I am only interested in the RssController, so I run the following command:
+
+<pre>
+request-log-analyzer ./app.log --select controller RssController
+</pre>
+
+This gave me the following:
+
+<pre>
+Rails action cache hits
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Cache hit ┃  18147 hits (70.2%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+No hit    ┃   7712 hits (29.8%) ┃░░░░░░░░░░░░░░░░
+
+Request duration - top 20 by cumulative time ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RssController#fresh.html [GET]           ┃   25840 ┃ 16883.51s ┃     0.65s
+RssController#fresh.rss [GET]            ┃      19 ┃    44.67s ┃     2.35s
+
+Process blockers (> 1 sec duration)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RssController#fresh.html [GET] ┃   7172 hits (99.7%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+RssController#fresh.rss [GET]  ┃     19 hits (0.3%)  ┃
+</pre>
+
+This explains a lot. When the RssController is hit, and we have a cache hit, there is no problem. But when we do not have a cache hit (7712) the regeneration of the cache is extremely slow. This does not show up in the initial request-log-analyzer run, as the average execution time of the total is pretty quick (0.65s).
