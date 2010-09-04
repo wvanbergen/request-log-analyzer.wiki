@@ -8,6 +8,7 @@ h2. Upcoming version
 ** ODBC-style: @--database adapter=mysql;username=root;host=localhost;database=requests@
 ** Memory database: @--database adapter=sqlite3;database=:memory:@
 * Keep the previous database by default, pass the @--reset-database@ option to clear the database before parsing.
+* Added an IRB console to inspect a request database. Run with @request-log-analyzer console --database requests.db --format rails@
 
 h2. Request-log-analyzer 1.2 release cycle
 
