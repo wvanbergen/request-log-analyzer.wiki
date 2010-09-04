@@ -1,5 +1,6 @@
-h2. Master
+h3. Version 1.8.1
 
+* Added Oink support for Rails.
 * Added @--mailsubject@ option (Issue 51).
 * Fixed require exception on empty rails folder
 
