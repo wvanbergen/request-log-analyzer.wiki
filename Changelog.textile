@@ -4,7 +4,7 @@ h2. Request-log-analyzer 1.2 release cycle
 
 h3. Version 1.2.8
 
-* Improved Apache log format. Can now handle any kind of Apache access log file format by providing the --apache-format commind line argument.
+* Improved Apache log format. Can now handle any kind of "Apache access log file format":http://httpd.apache.org/docs/1.3/mod/mod_log_config.html by providing the @--apache-format <format>@ commind line argument.
 * Allow FileFormats to be constructed dynamically (used for the Apache format implementation).
 * Refactored parameter passing during parsing to allow for more flexibility.
 
