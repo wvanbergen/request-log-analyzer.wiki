@@ -14,7 +14,6 @@ h1. Usage
     Usage: ruby analyze.rb [FILE] [OPTION]
     Analyze the given log FILE with the given OPTION
     Example: ruby analyze.rb mongrel.log
-
     Options:
      -g, --guess-database-time     Guess database times if they are not explicitly logged.
      -f, --fast                    Only parse 'Completed' log lines (displays less information).
