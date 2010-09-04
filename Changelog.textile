@@ -1,6 +1,14 @@
 h2. Master
 
-* First version of Postgresql support (We need more postgresql logs. Please help us out!)
+Nothing yet!
+
+h2. Request-log-analyzer 1.6 release cycle
+
+h3. Version 1.6.0
+
+* [[PostgreSQL query log]] support. (Add @--format postgresql@ to your command if auto-detection fails.) <br />
+We only had a limited sample of PostgreSQL log to implement the file format.Please support us and send in a fragment of your PostgreSQL query log file!
+* Fixed Rails action cache hit detection for newer Rails versions.
 
 h2. Request-log-analyzer 1.5 release cycle
 
