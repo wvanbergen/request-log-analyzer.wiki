@@ -4,4 +4,4 @@ h2. Query duration in milliseconds
 
 By default, MySQL reports the query and lock duration as whole seconds in the slow query log. To get a more detailed number for improved results, a patch is available that makes MySQL report the query duration as a floating point number in its log. Request-log-analyzer can parse these floating point numbers as well. 
 
-For more information about this patch, see the "MySQL performance blog":http://www.mysqlperformanceblog.com/2006/09/06/slow-query-log-analyzes-tools/ and "the patch at MySQL forge":http://forge.mysql.com/projects/project.php?id=156
+For more information about this patch, see the "MySQL performance blog":http://www.mysqlperformanceblog.com/2006/09/06/slow-query-log-analyzes-tools/ and "the patch itself":http://forge.mysql.com/projects/project.php?id=156 at MySQL forge.
