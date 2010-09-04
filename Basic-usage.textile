@@ -6,7 +6,7 @@ If you want to analyze a rails production log, use the following syntax:
 <pre>
   request-log-analyzer production.log
 </pre>
-This will generate a report, similar to our [sample-ourput](http://wiki.github.com/wvanbergen/request-log-analyzer/sample-output)
+This will generate a report, similar to our [sample-output](http://wiki.github.com/wvanbergen/request-log-analyzer/sample-output).
 </p>
 
 <p>If you want analyze multiple files (because of logrotate or multiple mongrel log files), do this:
