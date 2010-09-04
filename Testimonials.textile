@@ -45,3 +45,5 @@ bq. Nice little tool for crunching through Rails logs and finding performance is
 bq. This tool to produce performance reports from logs is getting pretty impressive. *Mike Gunderloy* "yet again":http://afreshcup.com/2009/10/01/double-shot-552/ :-)
 
 bq. Before you decide to invest in a commercial performance monitor, make sure you squeeze all you can from the plain old log files in your local terminal. "Rendered Text":http://renderedtext.com/blog/2009/06/18/rails-log-analytics-using-request-log-analyzer
+
+bq. I've just seen the power of wvanbergen's request-log-analyzer. Hello new app idea! "@ryanbigg":http://twitter.com/ryanbigg
