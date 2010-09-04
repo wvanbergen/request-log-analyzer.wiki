@@ -53,6 +53,7 @@ h2. Output options
 The following options determine the output of request-log-analyzer.
 
 |_. Command line option |_. Explanation and default value |
+|^{white-space:nowrap}. @--output <format>@ | Use the given format to format the report. Supported are @FixedWidth@ (default) and @HTML@ |
 |^{white-space:nowrap}. @--file <filename>@ | Writes the report to the specified filename. No colors will be used (@--boring@ will be set implicitely). |
 |^{white-space:nowrap}. @--boring@<br /> @-b@ | No color will be used in output if this flag is set. Set this flag if your terminal application does not support Bash style colors. |
 |^{white-space:nowrap}. @--debug@ | Debug information will be printed during parsing if this flag is set. This can be used to detect problems. |
@@ -60,8 +61,8 @@ The following options determine the output of request-log-analyzer.
 
 h3. Examples
 
-Write the report to *report.txt*: <br />
-@$ request-log-analyzer log/production.log --file report.txt@
+Write a HTML report to *report.html*: <br />
+@$ request-log-analyzer log/production.log --file report.html --output HTML@
 
 Create a database named *requests.db* with all parsed request information <br />
 @$ request-log-analyzer log/production.log --database requests.db@
