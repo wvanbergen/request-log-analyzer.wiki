@@ -36,9 +36,6 @@ This will generate a report, similar to our [sample-ourput](http://wiki.github.c
   format        rss
   ip            192.168.1.1
   method        GET
-  view          show
-  status        200
-  url           http://example.com/employee.xml 
 </pre>
 </p>
 
