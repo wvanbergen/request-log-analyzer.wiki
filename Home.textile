@@ -29,4 +29,5 @@ h2. Topics
 h2. Additional information
 
  * Check out the [[Development]] page if you want to help out on this project.
+ * The [[Changelog]] documents what has changed over the different releases.
  * <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">My blog posts</a> on request-log-analyzer (may be somewhat dated)
