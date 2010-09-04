@@ -19,9 +19,11 @@ Request-log-analyzer tries to detect this situation. If such a situation is dete
 
 h3. Command line options
 
-<code>--single-lines</code>
+There are two command line options that will affect the behavior of request-log-analyzer regarding this problem:
 
-<code>--assume-correct-order</code>
+<code>--single-lines</code>: Setting this flag will force RLA to handle every parsed line on its own and not try to combine them to complete requests. Some context information about requests will be lost, and the reports will be less extensive because of it. On the other hand, no parsed line is ever discarded. 
+
+<code>--assume-correct-order</code>: Setting this flag will make RLA assume that any detected log order problems are caused by other causes than separate processes writing to the same log file. Set this option if you are sure you correctly setup your logging, as more request information will be retained.
 
 h2. Solution for Mongrel: one log file per port 
 
