@@ -13,7 +13,7 @@ h2. Smaller TODO items
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
 * Remove old branches from github.
 * Include rdoc documentation in gem.
-* Fix filters for status en format == html.
+* Fix field filter for status and format == html.
 * Add specs for Summarizer and Tracker classes.
 
 h2. Bigger features to add
@@ -25,5 +25,6 @@ h2. Bigger features to add
 
 h2. Documentation additions
 
-* Creating a custom log file format
+* Creating a custom log file format.
 * Tailing a log file.
+* Internal design documentation in Wiki.
