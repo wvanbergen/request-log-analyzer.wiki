@@ -2,11 +2,13 @@
 
 Use the "issues tracker":http://github.com/wvanbergen/request-log-analyzer/issues, or send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc. Or, read some [[Testimonials]] of our users and send one in yourself!
 
-Willem van Bergen - Bart ten Brinke
+|_. By: | Bart ten Brinke | & | Willem van Bergen |
+|_. On GitHub: | "barttenbrinke":http://github.com/barttenbrinke | | "wvanbergen":http://github.com/wvanbergen |
+|_. On Twitter: | "barttenbrinke":http://twitter.com/barttenbrinke | | "wvanbergen":http://twitter.com/wvanbergen |
 
 h2. Supported file formats
 
- * [[Rails request log]] files (default file format, or use @--rails-format <format identifier>@ for more parsing options) 
+ * [[Rails request log]] files (default format, or use @--rails-format <format>@ for more parsing options) 
  * Merb log files (@--format merb@)
  * Rack CommonLogger log files (@--format rack@)
  * [[Apache access log]] files (@--apache-format <format string>@)
@@ -41,7 +43,7 @@ h2. Additional information
 
  * Check out the [[Development]] page if you want to help out on this project.
  * The [[Changelog]] documents what has changed over the different releases.
- * <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">My blog posts</a> on request-log-analyzer (may be somewhat dated)
+ * <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">Willem's blog posts</a> on request-log-analyzer (may be somewhat dated)
 
 h2. Integrate request-log-analyzer with third-party tools
 
