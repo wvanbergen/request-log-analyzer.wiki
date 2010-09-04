@@ -2,17 +2,16 @@
 
 Use the "issues tracker":http://github.com/wvanbergen/request-log-analyzer/issues, or send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc. Or, read some [[Testimonials]] of our users and send one in yourself!
 
-|_. By: | Bart ten Brinke | & | Willem van Bergen |
-|_. On GitHub: | "barttenbrinke":http://github.com/barttenbrinke | | "wvanbergen":http://github.com/wvanbergen |
-|_. On Twitter: | "barttenbrinke":http://twitter.com/barttenbrinke | | "wvanbergen":http://twitter.com/wvanbergen |
+Designed and written by *Bart ten Brinke* ("github":http://github.com/barttenbrinke, "twitter":http://twitter.com/barttenbrinke) & *Willem van Bergen* ("github":http://github.com/wvanbergen, "twitter":http://twitter.com/wvanbergen)
 
 h2. Supported file formats
 
- * [[Rails request log]] files (default format, or use @--rails-format <format>@ for more parsing options) 
- * [[Merb log files]] (@--format merb@)
- * "Rack CommonLogger log":http://wiki.github.com/wvanbergen/request-log-analyzer/apache-access-log#rack files (@--format rack@)
- * [[Apache access log]] files (@--apache-format <format string>@)
- * [[Amazon S3 access log]] files (@--format amazon_s3@)
+|_. File format |_. Command line option |
+| [[Rails request log]] | _default_, or use @--rails-format <format>@ for more parsing options |
+| [[Merb request log]] | @--format merb@ |
+| "Rack CommonLogger log":http://wiki.github.com/wvanbergen/request-log-analyzer/apache-access-log#rack | @--format rack@ |
+| [[Apache access log]] | @--apache-format <format string>@ |
+| [[Amazon S3 access log]] | @--format amazon_s3@ |
 
 Moreover, you can easily create your own file formats easily or adapt one of the out-of-the-box formats for your own needs. See [[Creating your own file format definition]] for more information and instructions.
 
