@@ -1,60 +1,65 @@
-<pre>
-Usage: request-log-analyzer [LOGFILES*] <OPTIONS>
-</pre>
-<p>
-If you want to analyze a rails production log, use the following syntax:
-<pre>
-  request-log-analyzer production.log
-</pre>
-This will generate a report, similar to our [sample-output](http://wiki.github.com/wvanbergen/request-log-analyzer/sample-output).
-</p>
+If you want to analyze a Rails production log file, use the following syntax:
 
-<p>If you want analyze multiple files (because of logrotate or multiple mongrel log files), do this:
 <pre>
-  request-log-analyzer mongrel.0.log mongrel.1.log mongrel.2.log 
-   OR
-  request-log-analyzer mongrel*.log
-</pre>
-</p>
-
-<h1>Input options</h1>
-<pre>
-  --format <format>, -f      Uses the specified log file format. Defaults to rails.
-  --after <date>             Only consider requests from <date> or later.
-  --before <date>            Only consider requests before <date>.
-  --select <field> <value>   Only consider requests where <field> matches <value>.
-  --reject <field> <value>   Only consider requests where <field> does not match <value>.
-</pre>
-<p>Format currently only accepts rails or merb.</p>
-<p>After and before accept any date that is parsed by the Ruby Date.parse(string) function.</p>
-
-<p>Select and Reject have the same syntax and acccept the following flags:
-<pre>
-  FIELD_NAME    EXAMPLE_VALUE
-  controller    RssController
-  action        show
-  method        GET
-</pre>
-</p>
-
-
-
-<h1>Output options</h1>
-<pre>
-  --boring, -b               Output reports without ASCII colors."
-  --database <filename>, -d: Creates an SQLite3 database of all the parsed request information."
-  --debug                    Print debug information while parsing."
-  --file <filename>          Output to file."
+$ request-log-analyzer production.log
 </pre>
 
-If you want rla to gather all the requests from a log file and store the complete requests into an sqlite database.
-<pre>
-  request-log-analyzer -d requests.db production.log
-</pre>
-This comes in handy when you manually want to do extensive down drilling on the requests in your log file.
+This will generate a report, similar to our [[Sample output]]. If you want analyze multiple files (because of logrotate or multiple mongrel log files), you can provide multiple filenames or use wildcards. The files will be process in the order that they are given on the command line.
 
-If you want your report to write to a file, instead of your terminal, use the <code>--file</code> option.
 <pre>
-  request-log-analyzer production.log --file report.txt
+$ request-log-analyzer mongrel.2008-11.log mongrel.2008-12.log mongrel.2009-01.log 
+$ request-log-analyzer production.*.log
 </pre>
-Note that files do not include ASCII coloring.
+
+h3. Parsing from the standard input
+
+Request analyzer can also parse the standard input by using @-@ or @STDIN@ as filename. This is great in combination with the UNIX @tail -f@ command to parse information live, as it is written to the log file.
+
+<pre>
+$ tail -f production.log | request-log-analyzer -
+</pre>
+
+Request-log-analyzer will then parse any information that is written to the log file until it is stopped by pressing @CTRL+C@, after which it will present the performance report for all data that has been collected up to that point.
+
+h2. Input options
+
+Request-log-analyzer supports many command line options that alter the behavior of the application. The following options determine how input is handled.
+
+|_. Command line option |_. Explanation and default value |
+|^{white-space:nowrap}. @--format@<br /> @-f@ | Specifies the specified log file format. This can be one of the predefined formats(currently: @rails@, @merb@), or can be a filename of a format definition class. Defaults to @rails@. |
+|^{white-space:nowrap}. @--after <date>@ | Only consider requests from @<date>@ or later. Accepts any date that "DateTime#parse":http://www.ruby-doc.org/core/classes/DateTime.html#M002825 understands. |
+|^{white-space:nowrap}. @--before <date>@ | Only consider requests before @<date>@. Accepts any date that "DateTime#parse":http://www.ruby-doc.org/core/classes/DateTime.html#M002825 understands. |
+|^{white-space:nowrap}. @--select <field> <value>@ | Only consider requests before for which @<field>@ is equal to @<value>@. Note that the comparison is case-sensitive and field names are usually in lowercase. You can include @--select@ multiple times and combine it with @--reject@. |
+|^{white-space:nowrap}. @--reject <field> <value>@ | The opposite of @--select@: only consider requests before for which @<field>@ is *not* equal to @<value>@. |
+|^{white-space:nowrap}. @--assume-correct-order@ | If this flag is set, r-l-a will not try to detect ordering problems in the log file. See [[Configure logging]] for more information about this flag. |
+
+h3. Examples
+
+To analyze a Merb log file: <br />
+@$ request-log-analyzer -f merb log/production.log@
+
+To analyze a file with a custom file format definition ("more info":http://wiki.github.com/wvanbergen/request-log-analyzer/creating-your-own-file-format-definition): <br />
+@$ request-log-analyzer -f my_log_format.rb log/production.log@
+
+Only analyze requests from January: <br />
+@$ request-log-analyzer log/production.log --after 2009-01-01 --before 2009-02-01@
+
+Only analyze the *show* action of the *ProjectsController*: <br />
+<code>$ request-log-analyzer log/production.log</code> <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>--select controller ProjectsController --select action show</code>
+
+h2. Output options
+
+|_. Command line option |_. Explanation and default value |
+|^{white-space:nowrap}. @--file <filename>@ | Writes the report to the specified filename. No colors will be used (@--boring@ will be set implicitely). |
+|^{white-space:nowrap}. @--boring@<br /> @-b@ | No color will be used in output if this flag is set. Set this flag if your terminal application does not support Bash style colors. |
+|^{white-space:nowrap}. @--debug@ | Debug information will be printed during parsing if this flag is set. This can be used to detect problems. |
+|^{white-space:nowrap}. @--database <filename>@ <br />@-d <filename>@ | Create an SQLite 3 database @<filename>@ with all parsed information. See [[Creating a request database]] for more information on this topic and how to run queries on the resulting database file.  |
+
+h3. Examples
+
+Write the report to *report.txt*: <br />
+@$ request-log-analyzer log/production.log --file report.txt@
+
+Create a database named *requests.db* with all parsed request information <br />
+@$ request-log-analyzer log/production.log --database requests.db@
