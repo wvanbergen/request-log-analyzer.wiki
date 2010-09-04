@@ -1,0 +1,5 @@
+Request-log-analyzer can parse Merb log files by passing the @--format merb@ command line option.
+
+<pre>
+request-log-analyzer --format merb log/production.log
+</pre>
