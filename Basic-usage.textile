@@ -19,12 +19,21 @@ Usage: request-log-analyzer [LOGFILES*] <OPTIONS>
 </pre>
 
 <h1>Examples</h1>
-<pre>  
-  request-log-analyzer development.log
-</pre>
+If you want to analyze a rails production log, use the following syntax:
 <pre>
-  request-log-analyzer --boring mongrel.0.log mongrel.1.log mongrel.2.log 
+  request-log-analyzer production.log
 </pre>
+This will generate a report, similar to our [sample-ourput](http://wiki.github.com/wvanbergen/request-log-analyzer/sample-output)
+
+If you want analyze multiple files (because of logrotate or multiple mongrel log files), do this:
 <pre>
-  request-log-analyzer --format merb -d requests.db production.log
+  request-log-analyzer mongrel.0.log mongrel.1.log mongrel.2.log 
+   OR
+  request-log-analyzer mongrel*.log
 </pre>
+
+If you want rla to gather all the requests from a log file and store the complete requests into an sqlite database.
+<pre>
+  request-log-analyzer -d requests.db production.log
+</pre>
+This comes in handy when you manually want to do extensive down drilling on the requests in your log file.
