@@ -14,7 +14,7 @@ h2. Request-log-analyzer 1.2 release cycle
 
 h3. Master
 
-* Added mailer option to mail reports 
+* Mail option to automatically send you reports
 
 h3. Version 1.2.9
 
