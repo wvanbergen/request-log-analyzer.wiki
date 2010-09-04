@@ -36,4 +36,4 @@ h3. Profiling
 
 h3. SQL query analysis
 
-Most web applications communicate with a database using SQL queries. Some SQL queries can be very slow to execute. SOme of these queries can be significantly faster by using *indices*. "Query reviewer":http://github.com/dsboulder/query_reviewer is a Rails plugin that analyses how SQL queries that are executed and gives advise on setting indices that can speed up these queries.
+Most web applications communicate with a database using SQL queries. Some SQL queries can be very slow to execute. Some of these queries can be significantly faster by using *indices*. "Query reviewer":http://github.com/dsboulder/query_reviewer is a Rails plugin that analyses how SQL queries that are executed and gives advise on setting indices that can speed up these queries.
