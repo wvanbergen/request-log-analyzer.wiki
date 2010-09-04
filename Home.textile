@@ -9,8 +9,8 @@ Use the "issues tracker":http://github.com/wvanbergen/request-log-analyzer/issue
 h2. Supported file formats
 
  * [[Rails request log]] files (default format, or use @--rails-format <format>@ for more parsing options) 
- * Merb log files (@--format merb@)
- * Rack CommonLogger log files (@--format rack@)
+ * [[Merb log files]] (@--format merb@)
+ * "Rack CommonLogger log":http://wiki.github.com/wvanbergen/request-log-analyzer/apache-access-log#rack files (@--format rack@)
  * [[Apache access log]] files (@--apache-format <format string>@)
  * [[Amazon S3 access log]] files (@--format amazon_s3@)
 
