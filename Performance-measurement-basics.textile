@@ -19,6 +19,12 @@ h2. Improving the performance of your actions
 
 h2. Other performance analysis tools
 
+Besides analyzing log files, several other useful tools exists to measure and improve the performance of your application. Please contact me if you are ware of other performance analysis tools.
+
 h3. Profiling
 
+*Profiling* is a technique to analyze how much time your code needs to run, by measuring the time of every statement. It can also be used to measure memory usage. This technique delivers very detailed results so you know exactly what code is slow and can be improved. Its downsides are that it is very slow to run a profiler and it cannot be used in production mode. You can use request-log-analyzer to see what actions are slow and use profiling to analyze that action in more detail. "Ruby-prof":http://ruby-prof.rubyforge.org/ is a profiling tool for Ruby/Rails.
+
 h3. SQL query analysis
+
+Most web applications communicate with a database using SQL queries. Some SQL queries can be very slow to execute. SOme of these queries can be significantly faster by using *indices*. "Query reviewer":http://github.com/dsboulder/query_reviewer is a Rails plugin that analyses how SQL queries that are executed and gives advise on setting indices that can speed up these queries.
