@@ -1,6 +1,7 @@
 h2. Master
 
 * Improved Sinatra file format
+* Extracted regular expressions for common log fragments, like IP addresses and timestamps, to a shared module.
 
 h2. Request-log-analyzer 1.5 release cycle
 
