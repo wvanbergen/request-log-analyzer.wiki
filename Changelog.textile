@@ -1,6 +1,6 @@
 h2. Master
 
-* Added log splitting on PID to Rails rake task @rake rla:spli@ (Issue 56).
+* Added log splitting on PID to Rails rake task @rake rla:split@ (Issue 56).
 
 h2. Request-log-analyzer 1.8 release cycle
 
