@@ -21,7 +21,7 @@ h2. Topics
 
  * [[Performance measurement basics]]: get introduced quickly to the performance measurement basics.
  * [[Basic usage]]: get a performance report using your application's request log files.
- * [[Configure logging]]: configure logging correctly for your application to get the best results out of r-l-a.
+ * [[Configure logging]]: configure logging correctly for your application to get the best results out of r-l-a (now with [[munin]]!).
  * [[In-depth analysis]]: use filtering options to drill down to the cause of the performance issues.
  * [[Creating a request database]]: create an SQLite 3 database with all parsed request information and perform analyses using SQL queries.
  * [[Creating your own file format definition]]: gear the log analyzer towards your application and get more detailed results
