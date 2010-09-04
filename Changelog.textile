@@ -6,7 +6,7 @@ h2. Request-log-analyzer 1.5 release cycle
 
 h3. Version 1.5.4
 
-* Added support for [[DelayedJob log]] files. (Use @--format delayed_job if auto-detection fails.)
+* Added support for [[DelayedJob log]] files. (Add @--format delayed_job@ to your command if auto-detection fails.)
 * Fixed Rails 3 ActiveRecord deprecation notice.
 
 h3. Version 1.5.3
