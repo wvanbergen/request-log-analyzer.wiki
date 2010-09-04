@@ -2,10 +2,39 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.3 release cycle
 
-h3. Version 1.3.3
+h3. Version 1.3.4
 
 * Improved request duration parsing (%D directive) from [[Apache access log]] files.
 * Added [[Amazon S3 access log]] parser. Add @--format amazon_s3@ to you command line to use it. S3 access logs are disabled by default. See "the S3 documentation on server logging":http://docs.amazonwebservices.com/AmazonS3/latest/index.html?ServerLogs.html for more information to enable it.
+The following features have been added to request-log-analyzer since version 1.2.0:
+
+h2. Request-log-analyzer 1.3 release cycle
+
+h3. Version 1.3.4
+
+* Improved request duration parsing (%D directive) from [[Apache access log]] files.
+* Added [[Amazon S3 access log]] parser. Add @--format amazon_s3@ to you command line to use it. S3 access logs are disabled by default. See "the S3 documentation on server logging":http://docs.amazonwebservices.com/AmazonS3/latest/index.html?ServerLogs.html for more information to enable it.
+
+h3. Version 1.3.2
+
+* Tweaking to increase performance significantly.
+* Added a @--no-progress@ command line switch to disable the progress bar parsing for an additional speed improvement.
+
+h3. Version 1.3.1
+
+* E-mail option to automatically send you reports: add <code>--mail my@address.com</code> to your command line.
+* Allow other database connections than SQLite3 by passing a connection string to the @--database@ command line option. Examples:
+** SQLite3 file database: @--database filename.db@ (as before)
+** Connection URI: <code>--database postgresql://rla:rla@localhost/requests</code>
+** ODBC-style: @--database adapter=mysql;username=root;host=localhost;database=requests@
+** Memory database: @--database adapter=sqlite3;database=:memory:@
+* Keep the previous database by default, pass the @--reset-database@ option to clear the database before parsing.
+* Added an IRB console to inspect a request database just like Rails's @script/console@. Run with <br />@request-log-analyzer console -d <connection string>@
+* Fixed some require paths that were causing problems.
+
+h3. Version 1.3.3
+
+_Retracted release_
 
 h3. Version 1.3.2
 
