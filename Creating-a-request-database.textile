@@ -60,7 +60,7 @@ SELECT p.controller || '#' || p.action AS action, (ch.id IS NOT NULL) AS cache_h
  INNER JOIN processing_lines p ON (r.id = p.request_id) 
   LEFT JOIN cache_hit_lines ch ON (r.id = ch.request_id)
  WHERE p.controller = 'CachedPageController'
- GROUP BY action, cache_hit;
+ GROUP BY action, cache_hit
  ORDER BY action, cache_hit;
 </pre>
 
