@@ -8,6 +8,7 @@ h2. Supported file formats
 
  * Rails log files for both the production (@--format rails@, default) and development (@--format rails_development@) environment.
  * Merb log files (@--format merb@)
+ * Rack CommonLogger log files (@--format rack@)
  * [[Apache access log]] files (@--apache-format <format string>@)
  * [[Amazon S3 access log]] files (@--format amazon_s3@)
 
