@@ -1,6 +1,6 @@
 h2. Master
 
-* Added --mailsubject option (Issue 51).
+* Added @--mailsubject@ option (Issue 51).
 * Fixed require exception on empty rails folder
 
 h2. Request-log-analyzer 1.7 release cycle
