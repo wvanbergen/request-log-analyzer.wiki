@@ -34,6 +34,8 @@ h2. Lighttpd
 
 Lighttpd can create access logs that are compatible with Apache access logs. You can simply pass the Lighttp access log format string to the <code>--apache-format</code> command line switch.
 
+<a name="rack"></a>
+
 h2. Rack CommonLogger
 
 The "Rack CommonLogger":http://rack.rubyforge.org/doc/classes/Rack/CommonLogger.html also outputs Apache style access log lines. Therefore, r-l-a is able to parse these files as well, using the @--apache-format rack@ command line option, or shorter: @--format rack@.
