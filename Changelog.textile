@@ -1,6 +1,6 @@
 h2. Master
 
-* Added support for [DelayedJob log] files. (use @--format delayed_job if auto-detection fails)
+* Added support for [[DelayedJob log]] files. (use @--format delayed_job if auto-detection fails)
 
 h2. Request-log-analyzer 1.5 release cycle
 
