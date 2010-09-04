@@ -1,0 +1,11 @@
+"Scout":http://scoutapp.com, a hosted server and application monitoring service, integrates the Request Log Analyzer gem with their "Ruby on Rails Monitoring Plugin":http://scoutapp.com/plugin_urls/181-ruby-on-rails-monitoring. 
+
+Other than installing the request-log-analyzer gem on the server, nothing additional is required. A daily activity report is generated and made available within "scoutapp.com":scoutapp.com. 
+
+h2. Screenshots
+
+h3. Overview
+!http://img.skitch.com/20090915-bewa4wmyqk36a3e52qfge5dhe2.png!
+
+h3. Daily Analyzer Reports
+!http://img.skitch.com/20090915-mjc9qdhy1hmb1axmj11sk8auuf.png!
