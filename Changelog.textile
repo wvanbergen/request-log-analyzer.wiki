@@ -2,6 +2,11 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.2 release cycle
 
+h3. Version 1.2.7
+
+* Added Apache access log parser. To use, add @--format apache@ to your command line invocation
+* Make the release script send the gem to RubyForge as well.
+
 h3. Version 1.2.6
 
 * New, more robust gem release script using the ruby-git gem.
