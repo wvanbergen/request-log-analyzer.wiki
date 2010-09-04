@@ -35,4 +35,4 @@ RssController#index.html [GET] ┃   7172 hits (99.7%) ┃░░░░░░░�
 RssController#index.rss [GET]  ┃     19 hits (0.3%)  ┃
 </pre>
 
-This explains a lot. When the RssController is hit, and we have a cache hit, there is no problem. But when we do not have a cache hit (7712) the regeneration of the cache is extremely slow. This does not show up in the initial request-log-analyzer run, as the average execution time of the total is pretty quick (0.65s).
+This explains a lot. When the RssController is hit, and we have a cache hit, there is no problem. But when we do not have a cache hit (7712 times) the regeneration of the rss feed is extremely slow. This does not show up in the initial request-log-analyzer run, as the average execution time of the total is pretty quick (0.65s).
