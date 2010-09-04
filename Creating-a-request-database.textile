@@ -1,0 +1,14 @@
+RLA comes with an option to create an SQLite 3 database packed with all the data that is parsed from your log file. Creating a database is simple with the following command:
+
+<pre>
+$ request-log-analyzer -d requests.db production.*.log
+</pre> 
+
+For every line type, a table will be created and every time such a line is parsed, a record will be inserted into this table. Every record will have a @request_id@ field that can be used to tie all the records belonging to the same requests together. Parsing the log files will take some more time. However, the resulting database can be used to run specific queries on to get really in-depth information about performance bottlenecks, without ever re-parsing the log files.
+
+We are planning to develop a tool to easily query this database. For now, you can query the database by executing your own SQL queries.
+
+h2. Running SQL queries on the database
+
+You can simply open the database with the @sqlite3@ command line tool: @$ sqlite3 requests.db@.<br />
+Use the command @.tables@ to see what tables are in the database. @.schema <tablename>@ will show what fields are in the tables.
