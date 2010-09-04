@@ -53,10 +53,10 @@ class Floorplanner < RequestLogAnalyzer::FileFormat::Rails
   line_definition :current_user do |line|
     line.regexp = /Logged in as: (.+), account_type: (\w+)/
     line.captures << { :name => :email, :type => :string } \
-                 << { :name => :account_type, :type => :string }
+                  << { :name => :account_type, :type => :string }
   end
 
-# Append the default Rails report with some frequency tables
+  # Append the default Rails report with some frequency tables
   report(:append) do |analyze|
     analyze.frequency :locale, :title => "Request locales", :line_type => :current_locale
     analyze.frequency :account_type, :title => "Account types", :line_type => :current_user
