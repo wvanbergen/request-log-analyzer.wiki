@@ -2,23 +2,6 @@
 Usage: request-log-analyzer [LOGFILES*] <OPTIONS>
 </pre>
 
-<h1>Input options</h1>
-<pre>
-  --format <format>, -f      Uses the specified log file format. Defaults to rails.
-  --after <date>             Only consider requests from <date> or later.
-  --before <date>            Only consider requests before <date>.
-  --select <field> <value>   Only consider requests where <field> matches <value>.
-  --reject <field> <value>   Only consider requests where <field> does not match <value>.
-</pre>
-
-<h1>Output options</h1>
-<pre>
-  --boring, -b           Output reports without ASCII colors.
-  --database <filename>  Creates an SQLite3 database of all the parsed request information.
-  --debug                Print debug information while parsing.
-</pre>
-
-<h1>Examples</h1>
 If you want to analyze a rails production log, use the following syntax:
 <pre>
   request-log-analyzer production.log
@@ -31,6 +14,42 @@ If you want analyze multiple files (because of logrotate or multiple mongrel log
    OR
   request-log-analyzer mongrel*.log
 </pre>
+
+
+<h1>Input options</h1>
+<pre>
+  --format <format>, -f      Uses the specified log file format. Defaults to rails.
+  --after <date>             Only consider requests from <date> or later.
+  --before <date>            Only consider requests before <date>.
+  --select <field> <value>   Only consider requests where <field> matches <value>.
+  --reject <field> <value>   Only consider requests where <field> does not match <value>.
+</pre>
+
+After and before accept any date that is parsed by the Ruby Date.parse(string) function.
+Select and Reject have the same syntax and acccept the following flags:
+<pre>
+  FIELD_NAME    EXAMPLE_VALUE
+  controller    RssController
+  action        show
+  format        rss
+  ip            192.168.1.1
+  method        GET
+  view          show
+  status        200
+  url           http://example.com/employee.xml 
+</pre>
+
+
+
+
+<h1>Output options</h1>
+<pre>
+  --boring, -b           Output reports without ASCII colors.
+  --database <filename>  Creates an SQLite3 database of all the parsed request information.
+  --debug                Print debug information while parsing.
+</pre>
+
+<h1>Examples</h1>
 
 If you want rla to gather all the requests from a log file and store the complete requests into an sqlite database.
 <pre>
