@@ -2,6 +2,10 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.4 release cycle
 
+h3. HEAD
+* Scout integration tests
+* Munin integration tests
+
 h3. Version 1.4.0
 
 * Initial version of request-log-analyzer API.
