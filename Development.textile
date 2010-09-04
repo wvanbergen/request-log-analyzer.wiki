@@ -18,4 +18,16 @@ Some final notes:
 
 * Don't hesitate to ask us any questions or advice.
 * Don't hesitate to tell us if we are not being helpful.
+
+h2. Contributors
+
+A big thanks to the following people who submitted patches:
+
+* "James Edward Gray II":http://github.com/JEG2
+* "Daniel Lucraft":http://github.com/danlucraft
+* "Wes Oldenbeuving":http://github.com/narnach
+* "Nathan Wiebe":http://github.com/nwiebe
+* "Peter Suschlik":http://github.com/splattael
+* "László Bácsi":http://github.com/lackac
+
  
