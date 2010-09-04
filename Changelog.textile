@@ -2,6 +2,10 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.3 release cycle
 
+h3. Version 1.3.1
+
+* Fixed some require paths that were causing problems.
+
 h3. Version 1.3.0
 
 * E-mail option to automatically send you reports: add <code>--mail my@address.com</code> to your command line.
