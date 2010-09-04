@@ -29,7 +29,7 @@ We are planning to develop a tool to easily query this database. For now, you ca
 You can simply open the database with the @sqlite3@ command line tool: @$ sqlite3 requests.db@.<br />
 Use the command @.tables@ to see what tables are in the database. @.schema <tablename>@ will show what fields are in the tables.
 
-h3. Example queries
+h3. Example query: performance of XML requests
 
 The following query returns what actions are requested as XML, how often these actions are called, and the average and cumulative server time for these actions.
 <pre>
@@ -45,5 +45,30 @@ SELECT p.controller || '#' || p.action AS action, COUNT(action) AS frequency,
 
 The result will look something like this:
 |_. action |_. frequency |_. average_server_time |_. cumulative_server_time |
-| ProjectsController#show | 44 | 0.973 | 39.738 |
-| ... | ... | ... |... |
+| ProjectsController#show |>. 44 |>. 0.973 |>. 39.738 |
+| ProjectsController#index |>. 12 |>. 2.740 |>. 32.114 |
+| ... |>. ... |>. ... |>. ... |
+
+h3. Example query: cache performance
+
+The following query will determine how many requests can be served from cache. All my cached pages are actions of the @CachedPageController@.
+
+<pre>
+SELECT p.controller || '#' || p.action AS action, (ch.id IS NOT NULL) AS cache_hit,
+       COUNT(r.id) AS frequency
+  FROM requests r 
+ INNER JOIN processing_lines p ON (r.id = p.request_id) 
+  LEFT JOIN cache_hit_lines ch ON (r.id = ch.request_id)
+ WHERE p.controller = 'CachedPageController'
+ GROUP BY action, cache_hit;
+ ORDER BY action, cache_hit;
+</pre>
+
+The result will look something like this:
+
+|_. action |_. cache_hit |_. frequency |
+| CachedPageController#index |>. 0 |>. 328 |
+| CachedPageController#index |>. 1 |>. 9863 |
+| CachedPageController#products |>. 0 |>. 143 |
+| CachedPageController#products |>. 1 |>. 1986 |
+| ... |>. ... |>. ... |
