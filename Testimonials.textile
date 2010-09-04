@@ -47,3 +47,5 @@ bq. This tool to produce performance reports from logs is getting pretty impress
 bq. Before you decide to invest in a commercial performance monitor, make sure you squeeze all you can from the plain old log files in your local terminal. "Rendered Text":http://renderedtext.com/blog/2009/06/18/rails-log-analytics-using-request-log-analyzer
 
 bq. I've just seen the power of wvanbergen's request-log-analyzer. Hello new app idea! "@ryanbigg":http://twitter.com/ryanbigg
+
+bq. Ruby on Rails’ log analyzer. It really is better and better. With munin scripts. "Édouard Brière":http://tumblr.nanalegumene.net/post/202003467/request-log-analyzer-1-4-0
