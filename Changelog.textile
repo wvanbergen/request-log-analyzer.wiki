@@ -1,10 +1,16 @@
 h2. Master
 
-* Added a new output format: FancyHTML, which includes charts using the Google charts API. Add @--output FancyHTML@ to your command line to activate it.
-* Improved Sinatra/Rack format auto-detection.
-* Extracted regular expressions for common log fragments, like IP addresses and timestamps, to a shared module.
+* Nothing yet!
 
 h2. Request-log-analyzer 1.5 release cycle
+
+h3. Version 1.5.3
+
+* Fixed a small bug in the Rails development file format report.
+* Fixed the @:multiple => true@ option for frequency trackers
+* Added a beginning for a new output format: FancyHTML, which includes charts using the Google charts API. Add @--output FancyHTML@ to your command line to activate it.
+* Improved Sinatra/Rack format auto-detection.
+* Extracted regular expressions for common log fragments, like IP addresses and timestamps, to a shared module.
 
 h3. Version 1.5.2
 
