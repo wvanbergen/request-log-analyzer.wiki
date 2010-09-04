@@ -40,3 +40,6 @@ else
   puts "Port could not be introspected; we must not be running Mongrel in this instance."
 end
 </code></pre>
+
+You can simply invoke request-log-analyzer on all the files by using a wildcard: <br />
+@$ request-log-analyzer --assume-correct-order log/production.*.log@
