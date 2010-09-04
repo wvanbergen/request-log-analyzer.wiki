@@ -20,7 +20,7 @@ h2. Usage
 
 h2. Example output
 
-Note that this example was shortened for your viewing pleasure. The amount of results can be adjusted with the <code>-c</code> command line flag.
+Note that this example was shortened for your viewing pleasure. The amount of results per category can be adjusted with the <code>-c</code> command line flag.
 
 <pre>
 Rails log analyzer, by Willem van Bergen and  Bart ten Brinke
