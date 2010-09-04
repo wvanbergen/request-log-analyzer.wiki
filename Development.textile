@@ -1,22 +1,5 @@
 If you would like to help out, fork the project! You can work on any of the Todo items below, or implement your own features. If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
 
+* Look at the <a href="http://github.com/wvanbergen/request-log-analyzer/issues">issue tracker</a> for things to work on.
 * <a href="http://github.com/wvanbergen/request-log-analyzer/tree/master/DESIGN">DESIGN</a> contains some general information about how the project is set up internally. This may help you get started.
 * RDoc documentation can be found on "http://wvanbergen.github.com/request-log-analyzer/":http://wvanbergen.github.com/request-log-analyzer/
-
-h2. Smaller TODO items
-
-* Fix line numbers when parsing multiple files. Include source file names?
-* Add specs for subclassing FileFormats.
-
-h2. Bigger features to add
-
-* Redesign the way report definitions are written?
-* Format-specific functionality, by autoloading subclasses in the fileformat's namespace?
-* Use database as request source in pipeline;
-* Design and build a database query tool.
-* Speed! Speed! As faster is always better.
-
-h2. Documentation additions
-
-* Internal design documentation in Wiki.
-* Improve RDoc comments in source files
