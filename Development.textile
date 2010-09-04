@@ -1,4 +1,4 @@
-If you would like to help out, fork the project! If you want me to merge back the changes, please send a pull request. If you have any questions regarding helping out or the codebase, contact us on either "Willems GitHub account":http://github.com/wvanbergen/ or "Bart GitHub account":http://github.com/barttenbrinke/.
+If you would like to help out, fork the project! If you want me to merge back the changes, please send a pull request. If you have any questions regarding helping out or the codebase, contact us on either "Willem's GitHub account":http://github.com/wvanbergen/ or "Bart's GitHub account":http://github.com/barttenbrinke/.
 
 * Look at the <a href="http://github.com/wvanbergen/request-log-analyzer/issues">issue tracker</a> for things to work on.
 * [[Design]] contains some general information about how the project is set up internally. This may help you get started. This file is also available in the repo.
