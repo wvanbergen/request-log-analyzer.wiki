@@ -4,10 +4,6 @@ h2. Request-log-analyzer 1.3 release cycle
 
 h3. Version 1.3.1
 
-* Fixed some require paths that were causing problems.
-
-h3. Version 1.3.0
-
 * E-mail option to automatically send you reports: add <code>--mail my@address.com</code> to your command line.
 * Allow other database connections than SQLite3 by passing a connection string to the @--database@ command line option. Examples:
 ** SQLite3 file database: @--database filename.db@ (as before)
@@ -16,6 +12,12 @@ h3. Version 1.3.0
 ** Memory database: @--database adapter=sqlite3;database=:memory:@
 * Keep the previous database by default, pass the @--reset-database@ option to clear the database before parsing.
 * Added an IRB console to inspect a request database just like Rails's @script/console@. Run with <br />@request-log-analyzer console -d <connection string>@
+* Fixed some require paths that were causing problems.
+* Speeded up log parsing significantly.
+
+h3. Version 1.3.0
+
+_Retracted release_
 
 h2. Request-log-analyzer 1.2 release cycle
 
