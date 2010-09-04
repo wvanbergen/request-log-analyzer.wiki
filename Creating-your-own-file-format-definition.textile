@@ -8,6 +8,86 @@ Run request-log-analyzer with the <code>--format</code> (or <code>-f</code>) arg
 $ request-log-analyzer production.log --format my_format.rb
 </pre>
 
-Request-log-analyzer expects the file @my_format.rb@ to define the class @MyFormat@, as a subclass of @RequestLogAnalyzer::FileFormat@.
+Request-log-analyzer expects the file @my_format.rb@ to define the class @MyFormat@, as a subclass of @RequestLogAnalyzer::FileFormat::Base@ or another @FileFormat@ subclass.
 
 h2. Writing your own log file format
+
+The contents of my custom file format definition @my_format.rb@ should look something like this:
+
+<pre>
+class MyFormat < RequestLogAnalyzer::FileFormat::Base
+  # Define line types
+  line_definition :my_line_type do |line|
+    line.regexp = /My line looks something like: (.+)/
+    line.captures << { :name => :looks_like, :type => :string }
+  end
+
+  line_definition :another_line_type do |line| ...
+
+  # define the summary report
+  report do |analyze|
+    analyze. frequency :looks_like, :title => "Top 20 of looks like phrases", :amount=> 20
+  end
+end
+</pre>
+
+h2. A custom file format example
+
+For Floorplanner.com, we log some additional information for every request: the current locale, because we support multiple languages, and what user currently is logged in and what account type he has. The log file contains information like this:
+
+<pre>
+Using locale: en-US
+Logged in as: email@address.com, account_type: pro
+</pre>
+
+Parsing and analyzing this information can can be very insightful, so I create a custom file format. Because I want to parse the standard Rails log lines as well, I use @RequestLogAnalyzer::FileFormat::Rails@ as base class. The report should by extended by frequency tables for *locales* and *account types*. The contents of my format file @floorplanner.rb@:
+
+<pre>
+class Floorplanner < RequestLogAnalyzer::FileFormat::Rails
+
+  line_definition :current_locale do |line|
+    line.regexp = /Using locale\: ([A-z-]+)/
+    line.captures << { :name => :locale, :type => :string }
+  end
+
+  line_definition :current_user do |line|
+    line.regexp = /Logged in as (.+), account_type (\w+)/
+    line.captures << { :name => :email, :type => :string } \
+                 << { :name => :account_type, :type => :string }
+  end
+
+# Append the default Rails report with some frequency tables
+  report(:append) do |analyze|
+    analyze.frequency :locale, :title => "Request locales", :line_type => :current_locale
+    analyze.frequency :account_type, :title => "Account types", :line_type => :current_user
+  end
+end
+</pre>
+
+I can now use this file format by including the @--format@ command line option:
+
+<pre>
+request-log-analyzer --format floorplanner.rb production.log
+</pre>
+
+h3. Using filters
+
+Bacause the account_type information is now parsed, I can use this information as a filter. For instance, I can create a performance report in which only requests by pro-account holders are considered:
+
+<pre>
+request-log-analyzer --format floorplanner.rb production.log --select account_type pro
+</pre>
+
+h3. Using the request database
+
+The newly defined lines will be included in the database as well when one is created:
+
+<pre>
+request-log-analyzer --format floorplanner.rb production.log --database requests.db
+</pre>
+
+On this database, I can now run a query like:
+
+<pre>
+SELECT locale, COUNT(locale) FROM current_locale_lines GROUP BY locale;
+</pre>
