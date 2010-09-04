@@ -1,5 +1,14 @@
 The following features have been added to request-log-analyzer since version 1.2.0:
 
+h2. Upcoming version
+
+* Allow other database connections than SQLite3 by passing a connection string to the @--database@ command line option. Examples:
+** SQLite3 file database: @--database filename.db@
+** Connection URI: <code>--database postgresql://rla:rla@localhost/requests</code>
+** ODBC-style: @--database adapter=mysql;username=root;host=localhost;database=requests@
+** Memory database: @--database adapter=sqlite3;database=:memory:@
+* Keep the previous database by default, pass the @--reset-database@ option to clear the database before parsing.
+
 h2. Request-log-analyzer 1.2 release cycle
 
 h3. Version 1.2.9
