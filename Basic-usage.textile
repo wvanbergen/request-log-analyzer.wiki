@@ -31,7 +31,7 @@ Request-log-analyzer supports many command line options that alter the behavior 
 |^{white-space:nowrap}. @--before <date>@ | Only consider requests before @<date>@. Accepts any date that "DateTime#parse":http://www.ruby-doc.org/core/classes/DateTime.html#M002825 understands. |
 |^{white-space:nowrap}. @--select <field> <value>@ | Only consider requests for which @<field>@ is equal to @<value>@. Note that the comparison is case-sensitive and field names are usually in lowercase. You can include @--select@ multiple times and combine it with @--reject@. |
 |^{white-space:nowrap}. @--reject <field> <value>@ | The opposite of @--select@: only consider requests for which @<field>@ is *not* equal to @<value>@. |
-|^{white-space:nowrap}. @--assume-correct-order@ | If this flag is set, r-l-a will not try to detect ordering problems in the log file. See [[Configure logging]] for more information about this flag. |
+|^{white-space:nowrap}. @--parse-strategy <strategy>@ | The parse strategy determines how r-l-a handles request parsing problems. Valid strategies are @assume-correct@ (default), which tries to retain all parsed information and @cautious@, which discards requests when parsing problems are encountered to improve data validity. See [[Configure logging]] for more details on this topic. |
 
 h3. Examples
 
@@ -53,7 +53,7 @@ h2. Output options
 The following options determine the output of request-log-analyzer.
 
 |_. Command line option |_. Explanation and default value |
-|^{white-space:nowrap}. @--output <format>@ | Use the given format to format the report. Supported are @FixedWidth@ (default) and @HTML@ |
+|^{white-space:nowrap}. @--output <format>@<br /> @-o <format>@ | Use the given format to format the report. Supported are @FixedWidth@ (default) and @HTML@ |
 |^{white-space:nowrap}. @--file <filename>@ | Writes the report to the specified filename. No colors will be used (@--boring@ will be set implicitely). |
 |^{white-space:nowrap}. @--boring@<br /> @-b@ | No color will be used in output if this flag is set. Set this flag if your terminal application does not support Bash style colors. |
 |^{white-space:nowrap}. @--debug@ | Debug information will be printed during parsing if this flag is set. This can be used to detect problems. |
@@ -61,7 +61,7 @@ The following options determine the output of request-log-analyzer.
 
 h3. Examples
 
-Write a HTML report to *report.html*: <br />
+Write an HTML report to *report.html*: <br />
 @$ request-log-analyzer log/production.log --file report.html --output HTML@
 
 Create a database named *requests.db* with all parsed request information <br />
