@@ -2,7 +2,7 @@ If you would like to help out, fork the project! If you want me to merge back th
 
 * Look at the <a href="http://github.com/wvanbergen/request-log-analyzer/issues">issue tracker</a> for things to work on.
 * [[Design]] contains some general information about how the project is set up internally. This may help you get started. This file is also available in the repo.
-* RDoc documentation can be found on "http://wvanbergen.github.com/request-log-analyzer/":http://wvanbergen.github.com/request-log-analyzer/
+* RDoc documentation can be found on "http://rdoc.info/projects/wvanbergen/request-log-analyzer":http://rdoc.info/projects/wvanbergen/request-log-analyzer
 * See the [[Changelog]] to see what changed over the different releases of request-log-analyzer.
 
 h2. Getting your changes accepted
