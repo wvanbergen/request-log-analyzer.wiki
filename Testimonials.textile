@@ -14,7 +14,7 @@ bq. wvanbergen's request-log-analyzer whilst searching github, how did I not kno
 
 bq. Maybe you could mention the request log analyzer plugin: is very useful when using the Syslog format and has better formatted output than using just pl_analyze (refer to this one too). *miloops*
 
-bq. Sample output — request-log-analyzer — GitHub looks really nice! *RailsLove*
+bq. Sample output — request-log-analyzer — GitHub looks really nice! "RailsLove":http://tumble.railslove.com/post/70059422/sample-output-request-log-analyzer-github
 
 bq. What log analyzing tool do you use? I have found wvanbergen-request-log-analyzer to be pretty cool for that purpose. *Fernando Perez*
 
