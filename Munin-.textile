@@ -25,5 +25,5 @@ delete.value 0</pre>
 - Restart munin-node
 <pre>/etc/init.d/munin-node reload</pre>
 
-If you are running rails through passenger, you should also take a look at this blog post about [rails application visualization with munin]http://www.dcmanges.com/blog/rails-application-visualization-with-munin
+If you are running rails through passenger, you should also take a look at this blog post about "rails application visualization with munin":http://www.dcmanges.com/blog/rails-application-visualization-with-munin .
  
