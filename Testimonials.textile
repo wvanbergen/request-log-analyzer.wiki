@@ -34,4 +34,10 @@ bq. Cool. Thanks! Using rla now to analyze my 2.5GB of log files. I'm impressed:
 
 bq. We love request-log-analyzer! *scoutapp.com*
 
+bq. Request Log Analyzer + Scout = Lightweight & Rich Rails Monitoring *@rubyflow*
+
 bq. We have a home-grown tool which does some of these same tasks, but I think we'll probably replace it with request-log-analyzer *alexdean*
+
+bq. Really amazed at the power of Request-log-analyzer. sure is saving my day. *@emikerb*
+
+bq. The reason for [the switch to request-log-analyzer] is that request log analyzer let's you define your own parser which was exactly what we needed. "Fernando Blat":http://www.inwebwetrust.net/post/2009/09/19/request-log-analyzer
