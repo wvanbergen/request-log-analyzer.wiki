@@ -43,6 +43,7 @@ h3. Integration with third-party tools
 
  * As a [[Scout]] plugin
  * As a [[Munin]] plugin
+ * See [[Using request-log-analyzer as a library]] for more information about the r-l-a API.
 
 h2. Additional information
 
