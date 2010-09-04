@@ -11,8 +11,6 @@ h2. Smaller TODO items
 * Refactor timestamp handling;
 * Make usage output terminal width-aware;
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
-* Remove old branches from github.
-* Include rdoc documentation in gem.
 * Fix field filter for status and format == html.
 * Add specs for Summarizer and Tracker classes.
 
@@ -20,7 +18,7 @@ h2. Bigger features to add
 
 * Use database as request source in pipeline;
 * Merb language file and report [is being worked on];
-* More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements);
+* More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements); [partially done]
 * Design and build a database query tool.
 * Speed! Speed! As faster is always better.
 * Output object that will replace the current File and STDOUT output objects. This will enable easier report output and things as SVG and HTML output.
