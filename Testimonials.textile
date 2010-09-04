@@ -10,7 +10,7 @@ bq. It’s a great plugin! *Aleco*
 
 bq. I have discovered request-log-analyzer when looking for a way to monitor my Rails app. And I have to say I am very happy with it. Thank you very much for providing us with such tool. Best regards, *Edmond*
 
-bq. wvanbergen's request-log-analyzer whilst searching github, how did I not know of this!? *Kevin*
+bq. wvanbergen's request-log-analyzer whilst searching github, how did I not know of this!? *@Kevin*
 
 bq. Maybe you could mention the request log analyzer plugin: is very useful when using the Syslog format and has better formatted output than using just pl_analyze (refer to this one too). *miloops*
 
@@ -25,3 +25,7 @@ bq. Request Log Analyzer, buena pinta *@Porras*
 bq. My tip: gem install request-log-analyzer *@Tapajos*
 
 bq. Request log analyzer looks nice at Euruko *@Pabloformoso* 
+
+bq. best rails tool this week - request-log-analyzer *@rolfb*
+
+bq. Great tool to analyze your Rails/Merb log files to give you performance stats *@joelmoss*
