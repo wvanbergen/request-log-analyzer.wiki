@@ -1,0 +1,13 @@
+h2. Specifying log lines to parse
+
+The @--rails-format <format identifier>@ command line option can be used to specify what lines should be parsed. The less line types are considered, the faster the parsing will be. On the other hand, the report will be sparser because there will be less information available.
+
+|_. Identifier |_. Explanation |
+| *minimal* | Only parse the "Processing ..." and "Completed in ..." lines |
+| *production* | Parse exceptions and cache hit lines besides the _minimal_ lines  |
+| *development* | Parse exceptions, SQL queries, partial renderings besides the _minimal_ lines  |
+
+You can also specify the lines yourself using a comma separated list: <br />
+@--rails_format minimal,failure@
+
+h2. Configuring the logger
