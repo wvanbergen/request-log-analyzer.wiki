@@ -15,7 +15,7 @@ h2. Supported file formats
 
 Moreover, you can easily create your own file formats easily or adapt one of the out-of-the-box formats for your own needs. See [[Creating your own file format definition]] for more information and instructions.
 
-h2. Installation
+h2. Getting started
 
 Use RubyGems to install request-log-analyzer on your computer:
 
@@ -23,10 +23,10 @@ Use RubyGems to install request-log-analyzer on your computer:
 $ sudo gem install request-log-analyzer
 </pre>
 
-Alternatively, install the gem from the GitHub gem server instead:
+Now you can run request-log-analyzer to analyze a log file:
 
 <pre>
-$ sudo gem install wvanbergen-request-log-analyzer -s http://gems.github.com
+$ request-log-analyzer log/production.log
 </pre>
 
 h2. Topics
