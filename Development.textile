@@ -1,4 +1,4 @@
-If you would like to help out, fork the project! If you want me to merge back the changes, please send a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
+If you would like to help out, fork the project! If you want me to merge back the changes, please send a pull request. If you have any questions regarding helping out or the codebase, contact us on either "Willems GitHub account":http://github.com/wvanbergen/ or "Bart GitHub account":http://github.com/barttenbrinke/.
 
 * Look at the <a href="http://github.com/wvanbergen/request-log-analyzer/issues">issue tracker</a> for things to work on.
 * [[Design]] contains some general information about how the project is set up internally. This may help you get started. This file is also available in the repo.
@@ -7,7 +7,7 @@ If you would like to help out, fork the project! If you want me to merge back th
 
 h2. Getting your changes accepted
 
-We really like to receive patches and we will gladly accept them from anybody regardless of race, gender, nationality, sexual orientation, coding ability, etc., but please make sure to:
+We really like to receive patches and we will gladly accept them from anybody regardless of race, gender, nationality, sexual orientation, coding ability or species, but please make sure to:
 
 * *inform us* that you're working on something. This way we can keep track on what is happening and we can assist if needed.
 * *conform to* the current *coding style*. The style is not written down or defined explicitly, but comparing your code with the surrounding lines will give you a ballpark impression.
