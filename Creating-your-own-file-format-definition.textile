@@ -33,7 +33,7 @@ end
 
 h2. A custom file format example
 
-For Floorplanner.com, we log some additional information for every request: the current locale, because we support multiple languages, and what user currently is logged in and what account type he has. The log file contains information like this:
+For Floorplanner.com, we log some additional information for every request: the current locale, because we support multiple languages, and what user currently is logged in and what account type he has. The log file contains information like this for every request:
 
 <pre>
 Using locale: en-US
