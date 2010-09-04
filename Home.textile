@@ -1,13 +1,12 @@
-h1. Rails log analyzer
+h2. Rails log analyzer
 
-This is a simple command line tool to analyze Rails log files. Its purpose is to find what 
-actions are best candidates for optimization.
+This is a simple command line tool to analyze Rails log files. Its purpose is to find what actions are best candidates for optimization.
 
-This tool will parse all requests in the Rails logfile and aggregate the information. Once 
-it is finished parsing the log file, it will show the requests that take op most server 
-time. Different metrics are used (cumulative time, average time, blockers, DB time, etc)
+This tool will parse all requests in the Rails logfile and aggregate the information. Once it is finished parsing the log file, it will show the requests that take op most server time. Different metrics are used (cumulative time, average time, blockers, DB time, etc)
 
-h2. Usage
+Because the information is aggregated during parsing instead of afterwards, it is light on memory and can be run on your production servers. 
+
+h3. Usage
 
     Usage: ruby analyze.rb [FILE] [OPTION]
     Analyze the given log FILE with the given OPTION
@@ -18,7 +17,7 @@ h2. Usage
      -c, --amount <number>         The amount of results per category. Defaults to 10.
      -o, --output <reports*>        A comma separated list of the reports you want. Defaults to all.
 
-h2. Example output
+h3. Example output
 
 Note that this example was shortened for your viewing pleasure. The amount of results per category can be adjusted with the <code>-c</code> command line flag.
 
@@ -75,4 +74,47 @@ Requests graph - per hour
   15:00 - 4156                 : XXXXXXXXXXX
   16:00 - 2767                 : XXXXXXX
   ........
+</pre>
+
+h2. Insert requests to SQLite3 database
+
+If you want to do some analysis on the request data yourself, a separate tool is included that will insert all the request data from the log file into an SQLite 3 database. This database can be used for your own custom queries.
+
+<pre>
+$ ruby parsetodb.rb mongrel.0.log mongrel.1.log --datatabase requests.db
+</pre>
+
+This will parse the given log files and add all the found requests to requests.db. (The file will be created if it does not exists.) This is a simple SQLite3 database with two tables: <code>started_requests</code> and <code>completed_requests</code>. You can use the sqlite3 command line tool to perform queries on it:
+
+h3. Using the request database
+
+<pre>
+$ sqlite3 requests.db
+sqlite> .schema started_requests
+CREATE TABLE started_requests (
+          id INTEGER PRIMARY KEY AUTOINCREMENT, 
+          timestamp DATETIME NOT NULL, 
+          controller VARCHAR(255) NOT NULL, 
+          action VARCHAR(255) NOT NULL,
+          method VARCHAR(6) NOT NULL,          
+          ip VARCHAR(6) NOT NULL,          
+          completed_request_id INTEGER
+        );
+
+sqlite> SELECT COUNT(*) FROM started_requests;
+54367
+
+sqlite3> .schema completed_requests
+CREATE TABLE completed_requests (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          url VARCHAR(255) NOT NULL,
+          hashed_url VARCHAR(255),
+          status INTEGER NOT NULL,
+          duration FLOAT,
+          rendering FLOAT,
+          db FLOAT
+        );
+
+sqlite> SELECT COUNT(*) FROM completed_requests;
+54134
 </pre>
