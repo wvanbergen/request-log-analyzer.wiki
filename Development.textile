@@ -4,12 +4,13 @@ The <a href="http://github.com/wvanbergen/request-log-analyzer/tree/master/DESIG
 
 h2. Smaller TODO items
 
-* Dull version with only ASCII characters that is more compatible.
-* Use autoload / const_missing to load aggregators and filters
-* Refactor the way report definitions are written
-* Easy way to alter functionality by language file (subclasses / const_missing)
-* Refactor timestamp handling
-* Make usage output terminal width-aware.
+* Dull version with only ASCII characters that is more compatible;
+* Use autoload / const_missing to load aggregators and filters;
+* Refactor the way report definitions are written;
+* Easy way to alter functionality by language file (using subclasses);
+* Refactor timestamp handling;
+* Make usage output terminal width-aware
+* Include rdoc documentation in gem.
 
 h2. Bigger features to add
 
