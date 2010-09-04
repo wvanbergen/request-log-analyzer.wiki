@@ -5,6 +5,7 @@ h2. Request-log-analyzer 1.2 release cycle
 h3. Version 1.2.6
 
 * New, more robust gem release script using the ruby-git gem.
+* Updated outdated information in the gemspec file
 
 h3. Version 1.2.5
 
