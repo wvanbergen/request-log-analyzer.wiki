@@ -10,6 +10,7 @@ h2. Smaller TODO items
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
 * Fix line numbers when parsing multiple files
 * Add specs for Summarizer and Tracker classes.
+* Add specs for subclassing FileFormats.
 
 h2. Bigger features to add
 
@@ -21,6 +22,5 @@ h2. Bigger features to add
 
 h2. Documentation additions
 
-* Wiki: Creating a custom log file format.
 * Internal design documentation in Wiki.
 * Improve RDoc comments in source files
