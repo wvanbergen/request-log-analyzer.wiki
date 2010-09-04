@@ -50,6 +50,8 @@ Only analyze the *show* action of the *ProjectsController*: <br />
 
 h2. Output options
 
+The following options determine the output of request-log-analyzer.
+
 |_. Command line option |_. Explanation and default value |
 |^{white-space:nowrap}. @--file <filename>@ | Writes the report to the specified filename. No colors will be used (@--boring@ will be set implicitely). |
 |^{white-space:nowrap}. @--boring@<br /> @-b@ | No color will be used in output if this flag is set. Set this flag if your terminal application does not support Bash style colors. |
