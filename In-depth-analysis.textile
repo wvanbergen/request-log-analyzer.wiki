@@ -20,17 +20,17 @@ This gave me the following:
 
 <pre>
 Rails action cache hits
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Cache hit ┃  18147 hits (70.2%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 No hit    ┃   7712 hits (29.8%) ┃░░░░░░░░░░░░░░░░
 
 Request duration - top 20 by cumulative time ┃    Hits ┃      Sum. |      Avg.
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 RssController#index.html [GET]               ┃   25840 ┃ 16883.51s ┃     0.65s
 RssController#index.rss [GET]                ┃      19 ┃    44.67s ┃     2.35s
 
 Process blockers (> 1 sec duration)
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 RssController#index.html [GET] ┃   7172 hits (99.7%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 RssController#index.rss [GET]  ┃     19 hits (0.3%)  ┃
 </pre>
