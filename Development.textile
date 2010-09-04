@@ -1,13 +1,21 @@
-If you would like to help out, fork the project! If you want me to merge back the changes, please send me a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
+If you would like to help out, fork the project! If you want me to merge back the changes, please send a pull request. If you have any questions regarding helping out or the codebase, contact me on "my GitHub account":http://github.com/wvanbergen/.
 
 * Look at the <a href="http://github.com/wvanbergen/request-log-analyzer/issues">issue tracker</a> for things to work on.
 * [[Design]] contains some general information about how the project is set up internally. This may help you get started. This file is also available in the repo.
 * RDoc documentation can be found on "http://wvanbergen.github.com/request-log-analyzer/":http://wvanbergen.github.com/request-log-analyzer/
 * See the [[Changelog]] to see what changed over the different releases of request-log-analyzer.
 
-If you want us to accept your patches, please make sure to:
+h2. Getting your changes accepted
+
+We really like to receive patches and we will gladly accept them from anybody regardless of race, gender, nationality, sexual orientation, coding ability, etc., but please make sure to:
 
 * *inform us* that you're working on something. This way we can keep track on what is happening and we can assist if needed.
-* *check* that *all current specs* are running correctly. Only change specs if it is required for your changes.
+* *conform to* the current *coding standards*. 
+* *check* that *all current specs* are running correctly. Only change specs if it is required for your changes (run @rake spec@ to check).
 * *add specs* for any new functionality. Otherwise, we may break it in the future.
+
+Some final notes:
+
+* Don't hesitate to ask us any questions or advice.
+* Don't hesitate to tell us if we are not being helpful.
  
