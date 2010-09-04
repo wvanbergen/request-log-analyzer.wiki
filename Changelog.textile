@@ -29,7 +29,7 @@ h3. Version 1.2.3
 
 h3. Version 1.2.2
 
-Retracted release
+_Retracted release_
 
 h3. Version 1.2.1
 
