@@ -5,7 +5,7 @@ h2. Request-log-analyzer 1.3 release cycle
 h3. Version 1.3.3
 
 * Improved request duration parsing (%D directive) from [[Apache access log]] files.
-* Added Amazon S3 access log parser. Add @--format amazon_s3@ to you command line to use it. S3 access logs are disabled by default. See "the S3 documentation on server logging":http://docs.amazonwebservices.com/AmazonS3/latest/index.html?ServerLogs.html for more information to enable it.
+* Added [[Amazon S3 access log]] parser. Add @--format amazon_s3@ to you command line to use it. S3 access logs are disabled by default. See "the S3 documentation on server logging":http://docs.amazonwebservices.com/AmazonS3/latest/index.html?ServerLogs.html for more information to enable it.
 
 h3. Version 1.3.2
 
