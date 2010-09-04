@@ -4,7 +4,7 @@ h2. Performance metrics
 
 Performance metrics are usually based on multiple requests (and especially when using request-log-analyzer). Taking only a single request into account is not very useful, because the duration of a request can vary greatly and it does not take the frequency into account. 
 
-For Rails applications, it makes sense to look at groups of requests belonging to a certain *action*. Every request that is handled by the same action usually has a similar performance, because the same code is executed, similar queries are executed. 
+For Rails applications, it makes sense to look at groups of requests that are handled by a certain *action*. Every request that is handled by the same action usually has a similar performance, because the same code is executed, similar queries are executed. 
 
 * *Requests per second* is the amount of requests that can be handled within a second. The bigger this number is, the better. It is the most well-known performance metric for web applications, but it isn't without "criticism":http://www.therailsway.com/2009/1/6/requests-per-second .
 * *Average server time* is the average time that the server needs to handle a request. This duration is what the visitor has to wait for and determines the user experience. The lower this number is, the better.
