@@ -46,4 +46,4 @@ You can simply invoke request-log-analyzer on all the files by using a wildcard:
 
 If you are using a multiple machine setup, you could also take a look at the syslogger gem: "http://github.com/cpowell/sysloglogger":http://github.com/cpowell/sysloglogger.
 
-SyslogLogger is a Logger replacement that logs to syslog. It is almost drop-in with a few caveats. You can add SyslogLogger to your Rails production environment to aggregate logs between multiple machines
+SyslogLogger is a Logger replacement that logs to syslog. It is almost drop-in with a few caveats. You can add SyslogLogger to your Rails production environment to aggregate logs between multiple machines. A nice benefit of using the Syslogger is that it automatically groups each request and even adds the PID of the mongrel to the log file.
