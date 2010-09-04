@@ -69,4 +69,4 @@ If you do not have rails frozen, make a copy of the fragments.rb file and put it
 
 h2. Continuous log analysis
 
-If you want to do continuous analysis, you should take a look at the [[munin]] section.
+If you want to do continuous analysis, you should take a look at http://github.com/barttenbrinke/munin-plugins-rails/ which leverages request-log-analyzer to power munin.
