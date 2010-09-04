@@ -20,7 +20,7 @@ h2. Getting started
 Use RubyGems to install request-log-analyzer on your computer:
 
 <pre>
-$ sudo gem install request-log-analyzer
+$ gem install request-log-analyzer
 </pre>
 
 Now you can run request-log-analyzer to analyze a log file:
