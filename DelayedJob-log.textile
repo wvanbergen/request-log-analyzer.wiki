@@ -1,4 +1,4 @@
-Request-log-analyzer can parse Delayed::Job logs since version 1.5.4. If it fails to auto-detect this format, use the @--format delayed_job@ command line option. The report includes statistics on job frequency, job duration, and failed jobs.
+Request-log-analyzer can parse Delayed::Job logs since version 1.5.4. If it fails to auto-detect this format, use the @--format delayed_job@ command line option. The report includes statistics on job frequency, job duration, and failed jobs. Note that the @--before@ and @--after@ options aren't supported for Delayed Job log files as Delayed Job does not place time stamps in the log file as of version 1.7.0.
 
 h3. Log location
 
