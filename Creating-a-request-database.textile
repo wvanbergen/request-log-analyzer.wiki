@@ -39,7 +39,8 @@ SELECT p.controller || '#' || p.action AS action, COUNT(action) AS frequency,
  INNER JOIN processing_lines p ON (r.id = p.request_id) 
  INNER JOIN completed_lines c ON (r.id = c.request_id)
  WHERE format = 'xml' 
- GROUP BY action;
+ GROUP BY action
+ ORDER BY frequency DESC;
 </pre>
 
 The result will look something like this:
