@@ -6,7 +6,7 @@ Willem van Bergen - Bart ten Brinke
 
 h2. Supported file formats
 
- * [[Rails request log]] files (default file format, @--rails-format <format identifier>@) 
+ * [[Rails request log]] files (default file format, or use @--rails-format <format identifier>@ for more parsing options) 
  * Merb log files (@--format merb@)
  * Rack CommonLogger log files (@--format rack@)
  * [[Apache access log]] files (@--apache-format <format string>@)
