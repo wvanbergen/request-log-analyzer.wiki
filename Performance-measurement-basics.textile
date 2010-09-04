@@ -1,0 +1,17 @@
+Before you can start with this tool, you should know the basics of performance measurement of web applications.
+
+h2. Performance metrics
+
+*Requests / second*
+
+*Average request time*
+
+*Cumulative request time*
+
+h2. Improving the performance of your actions
+
+h2. Other performance analysis tools
+
+h3. Profiling
+
+h3. SQL query analysis
