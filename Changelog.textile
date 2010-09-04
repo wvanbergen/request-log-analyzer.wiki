@@ -1,9 +1,15 @@
 h2. Master
 
-* Added log splitting on PID to Rails rake task @rake rla:split@ (Issue 56).
-* Fixed type in gets_memory_protection mixin.
+* Percentile statistics (90% interval, median)
 
 h2. Request-log-analyzer 1.8 release cycle
+
+h3. Version 1.8.1
+
+* Ruby 1.9.2 and Rails 3 compatibility fixes
+* Rails 3 log format improvements
+* Added log splitting on PID to Rails rake task @rake rla:split@ (Issue 56).
+* Several smaller bugfixes
 
 h3. Version 1.8.0
 
