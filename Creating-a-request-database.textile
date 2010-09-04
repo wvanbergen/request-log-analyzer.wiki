@@ -72,3 +72,29 @@ The result will look something like this:
 | CachedPageController#products |>. 0 |>. 143 |
 | CachedPageController#products |>. 1 |>. 1986 |
 | ... |>. ... |>. ... |
+
+h2. Rails development file format
+
+Besides the default @rails@ file format, @rails_development@ exists as well. This file format parses some lines that are added to the log file if you are not running in production mode. Enable this format using the @--format@ command line option:
+
+<pre>
+$ request-log-analyzer --format rails_development --database requests.db log/development.log
+</pre>
+
+Now, the following tables will be available in your database as well:
+
+* *rendered_lines*: @render_file@ and @render_duration@.<br /> These lines contain benchmarks of the partial rendering.
+* *query_completed_lines*: @query_class@, @query_duration@ and @query_sql@.<br /> Benchmarks of executed SQL queries.
+* *query_cached_lines*: @cached_duration@ and @cached_sql@. <br /> SQL queries cached by Rails.
+
+h3. Example query: slowest partials
+
+The following query will find the partials that have the slowest average render time:
+
+<pre>
+SELECT render_file, COUNT(render_file) AS frequency, 
+       AVG(render_duration) AS average_render_time 
+  FROM rendered_lines 
+ GROUP by render_file 
+ ORDER BY average_render_time DESC;
+</pre>
