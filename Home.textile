@@ -1,5 +1,7 @@
 *Request-log-analyzer* (r-l-a) is a simple command line tool to analyze Merb and Rails log files. Its purpose is to find what actions are best candidates for optimization. It parses the provided log files and aggregates the parsed information to build a performance report. See [[Sample output]] for an example of this report.
 
+Send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc.
+
 h2. Topics
 
  * [[Performance measurement basics]]: get introduced quickly to the performance measurement basics.
