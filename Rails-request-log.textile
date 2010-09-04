@@ -32,7 +32,7 @@ Note that you should specify at least a header line and a footer line so r-l-a k
 
 h2. Minimum logger level
 
-RLA requires a minimum log level of :info. Log levels greater than :info do not write request metrics to the log file.
+RLA requires a minimum log level of @:info@. Log levels greater than :info do not write request metrics to the log file.
 
 h2. Configuring the logger
 
