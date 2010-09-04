@@ -1,0 +1,141 @@
+Below is a sample report that request-log-analyzer can produce for your log files. Some lists have been shortened for your reading pleasure.
+
+<pre>
+Request summary
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Parsed lines:         555980
+Parsed requests:      260128
+Skipped requests:     47
+Warnings:             :no_current_request: 47, :teaser_check_failed: 2
+
+First request:        2008-12-22 10:22:10
+Last request:         2008-12-31 06:50:06
+Total time analyzed:  9 days
+
+
+Top 20 hits
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PageController#index.html [GET]                  ┃  34170 hits (13.1%) ┃░
+PageController#updates.html [GET]                ┃  27236 hits (10.5%) ┃
+ProjectsController#show.html [GET]               ┃  26860 hits (10.3%) ┃
+ApplicationController#rescue_from_404.html [GET] ┃  21293 hits (8.2%)  ┃
+ProjectsController#show.xml [GET]                ┃  15743 hits (6.1%)  ┃
+
+HTTP methods
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GET     ┃ 243970 hits (93.8%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+POST    ┃  13959 hits (5.4%)  ┃░░
+PUT     ┃   1267 hits (0.5%)  ┃
+DELETE  ┃    922 hits (0.4%)  ┃
+OPTIONS ┃     10 hits (0.0%)  ┃
+
+HTTP statuses returned
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+200 ┃ 203287 hits (82.9%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+302 ┃  21906 hits (8.9%)  ┃░░░░
+301 ┃  16936 hits (6.9%)  ┃░░░
+404 ┃   2292 hits (0.9%)  ┃
+407 ┃    575 hits (0.2%)  ┃
+400 ┃    110 hits (0.0%)  ┃
+403 ┃     11 hits (0.0%)  ┃
+406 ┃     11 hits (0.0%)  ┃
+500 ┃      3 hits (0.0%)  ┃
+
+Rails action cache hits
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+No hit    ┃ 210380 hits (80.9%) ┃░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+Cache hit ┃  49748 hits (19.1%) ┃░░░░░░░░
+
+Request duration - top 20 by cumulative time   ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PageController#updates.html [GET]              ┃   27236 ┃ 17769.25s ┃     0.65s
+ProjectsController#show.xml [GET]              ┃   12279 ┃  2185.42s ┃     0.18s
+PageController#demo.html [GET]                 ┃    6577 ┃  1811.70s ┃     0.28s
+ProjectsController#show.html [GET]             ┃   21483 ┃  1353.46s ┃     0.06s
+AccountController#dashboard.html [GET]         ┃   10841 ┃  1274.48s ┃     0.12s
+
+Request duration - top 20 by average time      ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ProjectsController#copy.html [POST]            ┃      12 ┃   123.56s ┃    10.30s
+AdministrationController#index.html [GET]      ┃      62 ┃   223.23s ┃     3.60s
+AdministrationController#referers.html [GET]   ┃      12 ┃    32.97s ┃     2.75s
+PageController#updates.rss [GET]               ┃      21 ┃    49.31s ┃     2.35s
+ArticlesController#new.html [GET]              ┃       1 ┃     2.02s ┃     2.02s
+
+Database time - top 20 by cumulative time     ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PageController#demo.html [GET]                ┃    6576 ┃  1353.73s ┃     0.21s
+AccountController#dashboard.html [GET]        ┃   10573 ┃  1109.05s ┃     0.10s
+ProjectsController#show.html [GET]            ┃   20047 ┃   968.84s ┃     0.05s
+PageController#updates.html [GET]             ┃   26681 ┃   722.47s ┃     0.03s
+PageController#index.html [GET]               ┃   33845 ┃   440.72s ┃     0.01s
+
+Database time - top 20 by average time         ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ArticlesController#new.html [GET]              ┃       1 ┃     2.00s ┃     2.00s
+ArticlesController#edit.html [GET]             ┃      16 ┃    23.80s ┃     1.49s
+ElementCategoriesController#edit.html [GET]    ┃      40 ┃    55.88s ┃     1.40s
+TopicsController#new.html [GET]                ┃       1 ┃     0.33s ┃     0.33s
+StylesController#show.html [GET]               ┃      15 ┃     4.44s ┃     0.30s
+
+View rendering time - top 20 by cumulative tim ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PageController#updates.html [GET]              ┃   27236 ┃ 16796.88s ┃     0.62s
+ApplicationController#rescue_from_404.html [GE ┃   21293 ┃   213.82s ┃     0.01s
+AdministrationController#index.html [GET]      ┃      62 ┃   209.85s ┃     3.38s
+ProjectsController#show.xml [GET]              ┃   12279 ┃   139.66s ┃     0.01s
+AdvertisementsController#random.xml [GET]      ┃   13782 ┃   136.73s ┃     0.01s
+
+View rendering time - top 20 by average time   ┃    Hits ┃      Sum. |      Avg.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AdministrationController#index.html [GET]      ┃      62 ┃   209.85s ┃     3.38s
+AdministrationController#referers.html [GET]   ┃      12 ┃    31.02s ┃     2.59s
+PageController#updates.rss [GET]               ┃      21 ┃    47.55s ┃     2.26s
+PageController#updates.html [GET]              ┃   27236 ┃ 16796.88s ┃     0.62s
+ProjectsController#show.html [GET]             ┃      18 ┃    10.98s ┃     0.61s
+
+Process blockers (> 1 sec duration)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PageController#updates.html [GET]                  ┃   7552 hits (90.8%)
+UsersController#create.xml [POST]                  ┃     79 hits (1.0%)
+AdministrationController#index.html [GET]          ┃     62 hits (0.7%)
+ProjectsController#show.xml [GET]                  ┃     46 hits (0.6%)
+ElementCategoriesController#edit.html [GET]        ┃     39 hits (0.5%)
+
+Requests graph - average per day per hour
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  0:00 - 3936 hits       : ░░░░░░░░░
+  1:00 - 4002 hits       : ░░░░░░░░░
+  2:00 - 4336 hits       : ░░░░░░░░░░
+  3:00 - 3942 hits       : ░░░░░░░░░
+  4:00 - 4210 hits       : ░░░░░░░░░░
+  5:00 - 5118 hits       : ░░░░░░░░░░░░
+  6:00 - 5334 hits       : ░░░░░░░░░░░░░
+  7:00 - 3320 hits       : ░░░░░░░░
+  8:00 - 3587 hits       : ░░░░░░░░
+  9:00 - 3758 hits       : ░░░░░░░░░
+ 10:00 - 6130 hits       : ░░░░░░░░░░░░░░
+ 11:00 - 7436 hits       : ░░░░░░░░░░░░░░░░░░
+ 12:00 - 7419 hits       : ░░░░░░░░░░░░░░░░░░
+ 13:00 - 8184 hits       : ░░░░░░░░░░░░░░░░░░░░
+ 14:00 - 7768 hits       : ░░░░░░░░░░░░░░░░░░
+ 15:00 - 7463 hits       : ░░░░░░░░░░░░░░░░░░
+ 16:00 - 7116 hits       : ░░░░░░░░░░░░░░░░░
+ 17:00 - 5899 hits       : ░░░░░░░░░░░░░░
+ 18:00 - 4995 hits       : ░░░░░░░░░░░░
+ 19:00 - 5305 hits       : ░░░░░░░░░░░░
+ 20:00 - 5482 hits       : ░░░░░░░░░░░░░
+ 21:00 - 5300 hits       : ░░░░░░░░░░░░
+ 22:00 - 5060 hits       : ░░░░░░░░░░░░
+ 23:00 - 4959 hits       : ░░░░░░░░░░░░
+
+
+Failed requests
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NoMethodError                                 ┃    512 hits (55.3%) ┃░░░░
+ActionController::RoutingError                ┃    210 hits (22.7%) ┃░░
+ActionController::UnknownAction               ┃    126 hits (13.6%) ┃░
+ActionView::TemplateError                     ┃     51 hits (5.5%)  ┃
+ActiveRecord::StatementInvalid                ┃     25 hits (2.7%)  ┃
+CGI::Session::CookieStore::TamperedWithCookie ┃      2 hits (0.2%)  ┃
+</pre>
