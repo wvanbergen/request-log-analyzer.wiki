@@ -2,6 +2,8 @@ Before you can start with this tool, you should know the basics of performance m
 
 h2. Performance metrics
 
+A performance metric is a way to measure the performance of your application. The result, usually a number, can be used to describe the current performance of your application, or the performance improvement in comparison with a previous result.
+
 Performance metrics are usually based on multiple requests (and especially when using request-log-analyzer). Taking only a single request into account is not very useful, because the duration of a request can vary greatly and it does not take the frequency into account. 
 
 For Rails applications, it makes sense to look at groups of requests that are handled by a certain *action*. Every request that is handled by the same action usually has a similar performance, because the same code is executed, similar queries are executed. 
