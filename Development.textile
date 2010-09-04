@@ -5,7 +5,6 @@ If you would like to help out, fork the project! You can work on any of the Todo
 
 h2. Smaller TODO items
 
-* Use autoload / const_missing to load aggregators and filters;
 * Refactor the way report definitions are written;
 * Easy way to alter functionality by language file (using subclasses);
 * Refactor timestamp handling;
