@@ -1,6 +1,6 @@
 Request-log-analyzer (RLA) is a simple command line tool to analyze Merb and Rails log files. Its purpose is to find what actions are best candidates for optimization. For more information, see the README file.
 
-*Note*: the contents of this wiki is geared towards the new version in the @refactortree@ branch. For information about the current version, see the <a href="http://github.com/wvanbergen/request-log-analyzer/tree/master/README.textile">README file</a>, or <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">my blog posts</a> on the topic. 
+*Note*: the contents of this wiki is geared towards the new version in the @refactortree@ branch. For information about the current version, see the <a href="http://github.com/wvanbergen/request-log-analyzer/tree/master/README.textile">README file</a>, or <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">my blog posts</a> on the topic. The @refactortree@ branch will be released as a new gem soon.
 
 h2. Topics
 
