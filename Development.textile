@@ -23,8 +23,9 @@ h2. Contributors
 
 A big thanks to the following people who submitted patches:
 
+* "ngmoco / Ashley Martens":http://github.com/ngmoco
 * "Brent Faulkner":http://github.com/sbfaulkner
-* "James Edward Gray II":http://github.com/JEG2
+* "Scout.com / James Edward Gray II":http://github.com/JEG2
 * "Daniel Lucraft":http://github.com/danlucraft
 * "Wes Oldenbeuving":http://github.com/narnach
 * "Nathan Wiebe":http://github.com/nwiebe
