@@ -4,7 +4,7 @@ Send me a message on "my GitHub account":http://github.com/wvanbergen if you hav
 
 h2. Installation
 
-To install request-log-analyzer on your computer:
+Use RubyGems to install request-log-analyzer on your computer:
 
 <pre>
 $ sudo gem install request-log-analyzer
