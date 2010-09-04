@@ -33,8 +33,6 @@ This will generate a report, similar to our [sample-output](http://wiki.github.c
   FIELD_NAME    EXAMPLE_VALUE
   controller    RssController
   action        show
-  format        rss
-  ip            192.168.1.1
   method        GET
 </pre>
 </p>
