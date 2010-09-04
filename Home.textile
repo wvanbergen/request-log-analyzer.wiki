@@ -7,7 +7,7 @@ Designed and written by *Bart ten Brinke* ("github":http://github.com/barttenbri
 h2. Supported file formats
 
 |_. File format |_. Command line option |
-| [[Rails request log]] | _default_, or use @--rails-format <format>@ for more parsing options |
+| [[Rails request log]] | @--format rails@, or use @--rails-format <format>@ for more parsing options |
 | [[Merb request log]] | @--format merb@ |
 | "Rack CommonLogger log":http://wiki.github.com/wvanbergen/request-log-analyzer/apache-access-log#rack | @--format rack@ |
 | [[Apache access log]] | @--apache-format <format string>@ |
@@ -15,6 +15,8 @@ h2. Supported file formats
 | [[MySQL slow query log]] | @--format mysql@ |
 
 Moreover, you can easily create your own file formats easily or adapt one of the out-of-the-box formats for your own needs. See [[Creating your own file format definition]] for more information and instructions.
+
+For the built-in formats, request-log-analyzer auto-detects the file format for you, so you do not have to specify a @--format@ command line option. You can always do so if the auto-detection fails.
 
 h2. Getting started
 
