@@ -1,0 +1,1 @@
+Some tips to configure logging to get the best results out of request-log-analyzer will be added soon to this page.
