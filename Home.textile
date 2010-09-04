@@ -43,6 +43,6 @@ h2. Additional information
  * The [[Changelog]] documents what has changed over the different releases.
  * <a href="http://techblog.floorplanner.com/tag/request-log-analyzer/">My blog posts</a> on request-log-analyzer (may be somewhat dated)
 
-h2. 3rd party uses
+h2. 3rd party users of RLA
  * [[Scout]]
  * [[Munin]]
