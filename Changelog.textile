@@ -2,6 +2,10 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.3 release cycle
 
+h3. Upcoming version
+
+* Additional speed tweaks to improve parsing performance even further.
+
 h3. Version 1.3.5
 
 * Added statistics about data traffic for the file formats that contain this information (Apache, Amazon S3, Rack)
