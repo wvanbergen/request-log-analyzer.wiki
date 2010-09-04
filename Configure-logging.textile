@@ -15,15 +15,11 @@ In this example, what action was completed in 100ms, and what action in 567 ms? 
 
 h3. Request-log-analyzer's detection mechanism
 
-Request-log-analyzer tries to detect this situation. If such a situation is detected, a warning will be issued to inform you about the situation. Moreover, request-log-analyzer will discard both request, as it cannot be sure what information belongs to what request. This will prevent  invalid data creeping into the reports for a large part, but it will not always work. In some edge cases this detection mechanism will discard too little information
+Request-log-analyzer tries to detect this situation. If such a situation is detected, a warning will be issued to inform you about the situation. Moreover, request-log-analyzer will discard both request, as it cannot be sure what information belongs to what request. This will prevent  invalid data creeping into the reports for a large part, but it will not always work. In some edge cases this detection mechanism will discard too little information, in some cases it will discard too much. In any case, it is best to fix the logging configuration to prevent this from happening.
 
-h3. Command line options
+There is a command line flag that alters the method r-l-a uses when it detects these ordering problems:
 
-There are two command line options that will affect the behavior of request-log-analyzer regarding this problem:
-
-<p><code>--single-lines</code>: Setting this flag will force RLA to handle every parsed line on its own and not try to combine them to complete requests. Some context information about requests will be lost, and the reports will be less extensive because of it. On the other hand, no parsed line is ever discarded. </p>
-
-<p><code>--assume-correct-order</code>: Setting this flag will make RLA assume that any detected log order problems are caused by other causes than separate processes writing to the same log file. Set this option if you are sure you correctly setup your logging, as more request information will be retained.</p>
+@--assume-correct-order@: Setting this flag will make RLA assume that any detected log order problems are caused by other causes than separate processes writing to the same log file. Set this option if you are sure you correctly setup your logging, as more request information will be retained.
 
 h2. Solution for Mongrel: one log file per port 
 
