@@ -43,3 +43,7 @@ end
 
 You can simply invoke request-log-analyzer on all the files by using a wildcard: <br />
 @$ request-log-analyzer --assume-correct-order log/production.*.log@
+
+If you are using a multiple machine setup, you could also take a look at the syslogger gem: "http://github.com/cpowell/sysloglogger":http://github.com/cpowell/sysloglogger.
+
+SyslogLogger is a Logger replacement that logs to syslog. It is almost drop-in with a few caveats. You can add SyslogLogger to your Rails production environment to aggregate logs between multiple machines
