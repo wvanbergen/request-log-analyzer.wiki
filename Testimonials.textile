@@ -41,3 +41,5 @@ bq. We have a home-grown tool which does some of these same tasks, but I think w
 bq. Really amazed at the power of Request-log-analyzer. sure is saving my day. *@emikerb*
 
 bq. The reason for [the switch to request-log-analyzer] is that request log analyzer let's you define your own parser which was exactly what we needed. "Fernando Blat":http://www.inwebwetrust.net/post/2009/09/19/request-log-analyzer
+
+bq. Nice little tool for crunching through Rails logs and finding performance issues. "Mike Gunderloy":http://afreshcup.com/2009/06/05/double-shot-468/
