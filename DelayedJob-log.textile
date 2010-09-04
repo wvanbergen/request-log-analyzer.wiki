@@ -1,0 +1,5 @@
+Request-log-analyzer can parse Delayed::Job logs since version 1.5.4. If it fails to auto-detect this format, use the @--format delayed_job@ command line option. The report includes statistics on job frequency, job duration, and failed jobs.
+
+h3. Log location
+
+The DelajedJob log can usually be found in @RAILS_ROOT/log/delajed_job.log@
