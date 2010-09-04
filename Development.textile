@@ -11,7 +11,7 @@ We really like to receive patches and we will gladly accept them from anybody re
 
 * *inform us* that you're working on something. This way we can keep track on what is happening and we can assist if needed.
 * *conform to* the current *coding standards*. 
-* *check* that *all current specs* are running correctly. Only change specs if it is required for your changes (run @rake spec@ to check).
+* *check* that *all current specs* are running correctly (run @rake spec@ to verify). Only change specs if it is required for your changes.
 * *add specs* for any new functionality. Otherwise, we may break it in the future.
 
 Some final notes:
