@@ -30,6 +30,10 @@ You can also specify the lines to parse yourself using a comma separated list. Y
 
 Note that you should specify at least a header line and a footer line so r-l-a knows when a new requests starts in your log. Therefore, you should always include *processing* and *completed* (= *minimal*) in your line list.
 
+h2. Minimum logger level
+
+RLA requires a minimum log level of :info. Log levels greater than :info do not write request metrics to the log file.
+
 h2. Configuring the logger
 
 To get the best results out of the Rails format parser, logging must be set up correctly. See [[Configure logging]] for more information on tuning the Rails logger.
