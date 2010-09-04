@@ -1,1 +1,40 @@
-Some tips to configure logging to get the best results out of request-log-analyzer will be added soon to this page.
+To get the best results out of *request-log-analyzer*, we offer some tips on how to configure logging in your Rails application. The single most important issue is making sure that every process or thread writes to its own log file, so messages do not get mixed up.
+
+h2. The problem of mixed log files
+
+In its default configuration, Rails will write its log messages to a single log file: @log/<environment>.log@. In most production environments, multiple processes will be active to handle incoming requests. If there are more processes writing to the same log file at once, the messages can get mixed up. This is a problem when request-log-analyzer parses a log file. An example:
+
+<pre><code>
+Processing Controller1#action1 ...
+Processing Controller2#action2 ...
+Completed in 100ms...
+Completed in 567ms...
+</code></pre>
+
+In this example, what action was completed in 100ms, and what action in 567 ms? We can never be sure.
+
+h3. Request-log-analyzer's default behavior
+
+Request-log-analyzer tries to detect this situation. If such a situation is detected, a warning will be issued to inform you about the situation. Moreover, request-log-analyzer will discard both request, as it cannot be sure what information belongs to what request. This will prevent  invalid data creeping into the reports for a large part, but it will not always work. In some edge cases this detection mechanism will discard too little information
+
+h3. Command line options
+
+<code>--single-lines</code>
+
+<code>--assume-correct-order</code>
+
+h2. Solution for Mongrel: one log file per port 
+
+Add the following code to your @config/environments/production.rb@ file to create a separate log file for every port on which mongrel is active:
+
+<pre><code>
+# Use a different logger for distributed setups
+ObjectSpace.each_object(Mongrel::HttpServer) { |i| @port = i.port } rescue nil
+
+# Need to be able to run this code during migrations or console
+if @port and @port.to_i > 0
+  config.logger = Logger.new("#{RAILS_ROOT}/log/#{RAILS_ENV}.#{@port}.log", 'monthly')
+else
+  puts "Port could not be introspected; we must not be running Mongrel in this instance."
+end
+</code></pre>
