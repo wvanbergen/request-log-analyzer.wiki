@@ -2,9 +2,15 @@ The following features have been added to request-log-analyzer since version 1.2
 
 h2. Request-log-analyzer 1.3 release cycle
 
+h3. HEAD
+
+* Added support for Rack CommonLogger logs (@--format rack@).
+* Added "agent" and "referer" Apache log format constants.
+* Added statistics about data traffic for the file formats that contain this information (Apache, Amazon S3, Rack)
+* Improved request duration parsing (%D directive) from [[Apache access log]] files.
+
 h3. Version 1.3.4
 
-* Improved request duration parsing (%D directive) from [[Apache access log]] files.
 * Added [[Amazon S3 access log]] parser. Add @--format amazon_s3@ to you command line to use it. S3 access logs are disabled by default. See "the S3 documentation on server logging":http://docs.amazonwebservices.com/AmazonS3/latest/index.html?ServerLogs.html for more information to enable it.
 
 h3. Version 1.3.3
