@@ -8,11 +8,11 @@ chmod +x /usr/share/munin/plugins/rla_tracker</pre>
 <pre>ln -s /usr/share/munin/plugins/rla_tracker /etc/munin/plugins/rla_tracker</pre>
 - Open /etc/munin/plugin-conf.d/munin-node and add the following entry
 <pre>[rla_tracker]
-    env.log_file '/path/to/production.log'
-    env.lines 50000
-    user www-data
-    timeout 15
-    command /usr/local/bin/ruby %c</pre>
+env.log_file '/path/to/production.log'
+env.lines 50000
+user www-data
+timeout 15
+command /usr/local/bin/ruby %c</pre>
 - Make sure the log_file points to the correct file and that the user is allowed to read the log-file and run request-log-analyzer
 - Test your config by running munin-run
 <pre>cd /etc/munin/plugins/
@@ -25,5 +25,5 @@ delete.value 0</pre>
 - Restart munin-node
 <pre>/etc/init.d/munin-node reload</pre>
 
-If you are running rails through passenger, you should also take a look at this blog post: http://www.dcmanges.com/blog/rails-application-visualization-with-munin
+If you are running rails through passenger, you should also take a look at this blog post about [rails application visualization with munin]http://www.dcmanges.com/blog/rails-application-visualization-with-munin
  
