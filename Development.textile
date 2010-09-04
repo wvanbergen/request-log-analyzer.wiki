@@ -5,12 +5,9 @@ If you would like to help out, fork the project! You can work on any of the Todo
 
 h2. Smaller TODO items
 
-* Refactor the way report definitions are written;
-* Easy way to alter functionality by language file (using subclasses);
-* Refactor timestamp handling;
-* Make usage output terminal width-aware;
+* Refactor the way report definitions are written?
+* Easy way to alter functionality by language file (using subclasses)?
 * Handle parse warnings while using <code>--assume-correct-order</code> better;
-* Fix field filter for status and format == html.
 * Add specs for Summarizer and Tracker classes.
 
 h2. Bigger features to add
