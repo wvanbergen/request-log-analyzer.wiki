@@ -6,7 +6,7 @@ h2. Request-log-analyzer 1.6 release cycle
 
 h3. Version 1.6.3
 
-* Support for Rails 3 logs. Add @--format rails3@ to your command line if auto-detection fails. <br />
+* Initial support for Rails 3 logs. Add @--format rails3@ to your command line if auto-detection fails. <br />
 <em>Note:</em> The log format has changed since the release of the Rails 3 beta. Only the HEAD version of Rails 3 is supported by request-log-analyzer. 
 * Fixed a bug in the [[Amazon S3 access log]] parser.
 * Improved the graphs when using the @FancyHTML@ output.
