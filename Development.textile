@@ -23,6 +23,7 @@ h2. Bigger features to add
 * More detailed Rails language file (include partial rendering, around_filters, parameters, SQL statements);
 * Design and build a database query tool.
 * Speed! Speed! As faster is always better.
+* Output object that will replace the current File and STDOUT output objects. This will enable easier report output and things as SVG and HTML output.
 
 h2. Documentation additions
 
