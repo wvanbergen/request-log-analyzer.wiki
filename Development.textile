@@ -23,6 +23,7 @@ h2. Contributors
 
 A big thanks to the following people who submitted patches:
 
+* "Brent Faulkner":http://github.com/sbfaulkner
 * "James Edward Gray II":http://github.com/JEG2
 * "Daniel Lucraft":http://github.com/danlucraft
 * "Wes Oldenbeuving":http://github.com/narnach
