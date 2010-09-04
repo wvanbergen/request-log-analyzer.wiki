@@ -1,4 +1,8 @@
-Instead of using request-log-analyzer as a command line tool, you can also use it as a library and integrate it into other Ruby applications. Contact us for more information about the API.
+Instead of using request-log-analyzer as a command line tool, you can also use it as a library and integrate it into other Ruby applications. 
+
+* See the "DESIGN.rdoc":http://github.com/wvanbergen/request-log-analyzer/blob/master/DESIGN.rdoc file for more information about how r-l-a works
+* "RDoc documentation":http://rdoc.info/projects/wvanbergen/request-log-analyzer for all classes.
+* "Contact us":http://github.com/inbox/new/barttenbrinke for more information about the API.
 
 h2. API stability
 
