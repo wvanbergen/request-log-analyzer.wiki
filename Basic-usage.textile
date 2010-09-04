@@ -1,20 +1,21 @@
 <pre>
 Usage: request-log-analyzer [LOGFILES*] <OPTIONS>
 </pre>
-
+<p>
 If you want to analyze a rails production log, use the following syntax:
 <pre>
   request-log-analyzer production.log
 </pre>
 This will generate a report, similar to our [sample-ourput](http://wiki.github.com/wvanbergen/request-log-analyzer/sample-output)
+</p>
 
-If you want analyze multiple files (because of logrotate or multiple mongrel log files), do this:
+<p>If you want analyze multiple files (because of logrotate or multiple mongrel log files), do this:
 <pre>
   request-log-analyzer mongrel.0.log mongrel.1.log mongrel.2.log 
    OR
   request-log-analyzer mongrel*.log
 </pre>
-
+</p>
 
 <h1>Input options</h1>
 <pre>
