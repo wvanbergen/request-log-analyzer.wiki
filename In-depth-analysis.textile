@@ -44,7 +44,7 @@ After having deployed a fix of this slow behavior, I wanted to know if my fix ha
 request-log-analyzer ./app.log --select controller RssController --after 2009-01-10
 </pre>
 
-Sweet succuss :)!
+Sweet success :)!
 
 <pre>
 Rails action cache hits
