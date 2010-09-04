@@ -1,4 +1,6 @@
-h3. Version 1.8.1
+h2. Request-log-analyzer 1.8 release cycle
+
+h3. Version 1.8.0
 
 * Added Oink support for Rails.
 * Added @--mailsubject@ option (Issue 51).
