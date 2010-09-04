@@ -1,6 +1,7 @@
 h2. Master
 
 * Added log splitting on PID to Rails rake task @rake rla:split@ (Issue 56).
+* Fixed type in gets_memory_protection mixin.
 
 h2. Request-log-analyzer 1.8 release cycle
 
