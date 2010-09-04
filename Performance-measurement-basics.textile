@@ -20,7 +20,7 @@ h2. Improving the performance of your actions
 After you have detected what actions or code is slow, there are several techniques to improve the performance. 
 
 * *Only calculate what you need!* You will be surprised by the stuff that is being calculated without being necessary. 
-* *Caching*: store intermediate results in memory so they do not have to be calculated or evaluated again. More information: "Railscast":http://railscasts.com/episodes/115 "Rails caching tutorial":http://www.railsenvy.com/2007/2/28/rails-caching-tutorial
+* *Caching*: store intermediate results in memory so they do not have to be calculated or evaluated again. More information: "Railscast":http://railscasts.com/episodes/115 / "Rails caching tutorial":http://www.railsenvy.com/2007/2/28/rails-caching-tutorial
 * *Eager loading*: load more objects from the database at once with a single query. "More info":http://api.rubyonrails.org/classes/ActiveRecord/Associations/ClassMethods.html
 * *Algorithm analysis and improvement*: using smarter or faster algorithms for your calculations.
 
