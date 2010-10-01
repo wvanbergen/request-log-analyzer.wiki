@@ -1,6 +1,21 @@
 h2. Master
 
-* Percentile statistics (90% interval, median)
+Nothing yet!
+
+h2. Request-log-analyzer 1.9 release cycle
+
+h3. Version 1.9.2
+
+* Fixed an issue with the Rails 2 file format when ActiveRecord is disabled.
+
+h3. Version 1.9.1
+
+* Fixed format auto-detection issue that caused a Rails log file to show up as an Oink file.
+
+h3. Version 1.9.0
+
+* Added 90-percentile interval to numerical reports.
+* Some fixes for the Rails 3 file format
 
 h2. Request-log-analyzer 1.8 release cycle
 
