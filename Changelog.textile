@@ -4,6 +4,10 @@ Nothing yet!
 
 h2. Request-log-analyzer 1.9 release cycle
 
+h3. Version 1.9.3
+
+* Fixed a small date handling issue in Rails 3 file format.
+
 h3. Version 1.9.2
 
 * Fixed an issue with the Rails 2 file format when ActiveRecord is disabled.
