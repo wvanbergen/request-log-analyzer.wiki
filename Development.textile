@@ -21,17 +21,4 @@ Some final notes:
 
 h2. Contributors
 
-A big thanks to the following people who submitted patches:
-
-* "dissemble":http://github.com/dissemble
-* "Bart Zonneveld":http://github.com/bartzon
-* "ngmoco / Ashley Martens":http://github.com/ngmoco
-* "Brent Faulkner":http://github.com/sbfaulkner
-* "Scout.com / James Edward Gray II":http://github.com/JEG2
-* "Daniel Lucraft":http://github.com/danlucraft
-* "Wes Oldenbeuving":http://github.com/narnach
-* "Nathan Wiebe":http://github.com/nwiebe
-* "Peter Suschlik":http://github.com/splattael
-* "László Bácsi":http://github.com/lackac
-
- 
+A big thanks to all the people who submitted patches. See "Contributors":http://github.com/wvanbergen/request-log-analyzer/contributors for a full list.
