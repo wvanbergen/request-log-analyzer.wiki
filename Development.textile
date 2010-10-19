@@ -13,6 +13,7 @@ We really like to receive patches and we will gladly accept them from anybody re
 * *conform to* the current *coding style*. The style is not written down or defined explicitly, but comparing your code with the surrounding lines will give you a ballpark impression.
 * *check* that *all current specs* are running correctly (run @rake spec@ to verify). Only change specs if it is required for your changes.
 * *add specs* for any new functionality. Otherwise, we may break it in the future.
+* make sure you're not including any *hard tabs* or *trailing spaces* in your changes. This drives me MAD!
 
 Some final notes:
 
