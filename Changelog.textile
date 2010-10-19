@@ -4,6 +4,18 @@ Nothing yet!
 
 h2. Request-log-analyzer 1.9 release cycle
 
+h3. Version 1.9.6
+
+* Small improvements to the Rails 3 file format.
+
+h3. Version 1.9.5
+
+* Fixed a issue with the --select command line option not being parsed correctly.
+
+h3. Version 1.9.4
+
+* Small fixes in both the Rails 2 and Rails 3 file formats.
+
 h3. Version 1.9.3
 
 * Fixed a small date handling issue in Rails 3 file format.
