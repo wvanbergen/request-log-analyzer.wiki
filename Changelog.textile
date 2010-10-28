@@ -1,9 +1,13 @@
 h2. Master
 
-* Fixed a bug in parsing rails3's started line for Ruby 1.9.2 Time#to_s 
-* Added benchmarks of different rubies
+Nothing yet!
 
 h2. Request-log-analyzer 1.9 release cycle
+
+h3. Version 1.9.7
+
+* Fixed a bug in parsing rails3's started line for Ruby 1.9.2 Time#to_s 
+* Added benchmarks of different rubies
 
 h3. Version 1.9.6
 
