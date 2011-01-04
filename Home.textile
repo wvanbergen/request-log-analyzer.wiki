@@ -2,7 +2,7 @@
 
 Use the "issues tracker":http://github.com/wvanbergen/request-log-analyzer/issues, or send me a message on "my GitHub account":http://github.com/wvanbergen if you have questions, ideas, feature requests, bug reports, etc. Or, read some [[Testimonials]] of our users and send one in yourself!
 
-Designed and written by *Bart ten Brinke* ("github":http://github.com/barttenbrinke, "twitter":http://twitter.com/barttenbrinke) & *Willem van Bergen* ("github":http://github.com/wvanbergen, "twitter":http://twitter.com/willemvanbergen)
+Designed and written by *Bart ten Brinke* ("github":http://github.com/barttenbrinke, "twitter":http://twitter.com/barttenbrinke) & *Willem van Bergen* ("github":http://github.com/wvanbergen, "twitter":http://twitter.com/wvanbergen)
 
 h2. Supported file formats
 
