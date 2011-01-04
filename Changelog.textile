@@ -4,6 +4,15 @@ Nothing yet!
 
 h2. Request-log-analyzer 1.9 release cycle
 
+h3. Version 1.9.10
+
+* PostgreSQL format fixes
+* Fix in loading custom output formats from the command line.
+
+h3. Version 1.9.9
+
+* Added parsing of object instantiation counts to Oink file format.
+
 h3. Version 1.9.8
 
 * Fixed issue in Delayed::Job log parser when using multiple workers.
