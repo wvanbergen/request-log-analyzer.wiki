@@ -1,5 +1,12 @@
 h2. Master
 
+* Set up CI testing framework. Request-log-analyzer is now tested on Ruby 1.8.7, 1.9.2 and Ruby enterprise edition.
+
+h2. Request-log-analyzer 1.10 release cycle
+
+* Add support for the W3C log format. @--format w3c@
+* Add support for HAProxy logs. @--format haproxy@
+* Add support for providing the unit used for the Apache %D directive. Default: @%D@, or @%{micro}D@, in which case the values will be interpreted as microseconds. @%{milli}D@ will interpret them as milliseconds instead. (@%T@ interprets the value as seconds.)
 * Fixed parsing of Rails 3 Completed lines when another duration is specified (ex: Sphinx)
 
 h2. Request-log-analyzer 1.9 release cycle
