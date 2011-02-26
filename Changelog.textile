@@ -4,6 +4,8 @@ h2. Master
 
 h2. Request-log-analyzer 1.10 release cycle
 
+h3. Version 1.10.0
+
 * Add support for the W3C log format. @--format w3c@
 * Add support for HAProxy logs. @--format haproxy@
 * Add support for providing the unit used for the Apache %D directive. Default: @%D@, or @%{micro}D@, in which case the values will be interpreted as microseconds. @%{milli}D@ will interpret them as milliseconds instead. (@%T@ interprets the value as seconds.)
