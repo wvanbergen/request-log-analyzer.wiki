@@ -16,6 +16,7 @@ h2. Supported file formats
 | [[MySQL slow query log]] | @--format mysql@ |
 | [[PostgreSQL query log]] | @--format postgresql@ |
 | [[Oink log]] | @--format oink@ |
+| [[HAProxy httplog format]] | @--format haproxy@ |
 
 Moreover, you can easily create your own file formats easily or adapt one of the out-of-the-box formats for your own needs. See [[Creating your own file format definition]] for more information and instructions.
 
