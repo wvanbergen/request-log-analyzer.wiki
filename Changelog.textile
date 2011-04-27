@@ -1,8 +1,28 @@
 h2. Master
 
-* Set up CI testing framework. Request-log-analyzer is now tested on Ruby 1.8.7, 1.9.2 and Ruby enterprise edition.
+Nothing yet!
+
+h2. Request-log-analyzer 1.11 release cycle
+
+h3. Version 1.11.0
+
+*Important:* The @--gets-memory-protection@ command line switch is gone. Ruby 1.9 offers this functionality without a performance penalty. If you want to keep using this option in Ruby 1.8, please do not upgrade to this version.
+
+Also, removed some half-finished features that were not in a usable state and are not going to be further developed, like using a database as a request source and the "FancyHTML" output format.
+
+* The HAProxy file format now supports more old versions.
+* The Rails 3 format now reads "parameters" lines.
+* Better parsing of hostnames and IP addresses, fixing some edge cases in all file formats that use these.
+* Change @autoload@ magic to use regular @require@ to make the source code more understandable. 
+* File format specs are refactored to be more readable.
 
 h2. Request-log-analyzer 1.10 release cycle
+
+h3. Version 1.10.1
+
+* Small bugfix when using custom file formats in Ruby 1.9.2.
+* Small fix for Rails 3 processing line edge case.
+* Set up CI testing framework. Request-log-analyzer is now tested on Ruby 1.8.7, 1.9.2 and Ruby enterprise edition.
 
 h3. Version 1.10.0
 
