@@ -16,7 +16,7 @@ Also, removed some half-finished features that were not in a usable state and ar
 * Change @autoload@ magic to use regular @require@ to make the source code more understandable. 
 * File format specs are refactored to be more readable.
 
-One last note about the Postgres support: It works, but for some logfiles about 50% of all queries gets skipped. We are working on a solution for this. In practice we noticed that reducing the sample set by 50%, it actually doesn't skew the results that much, so you can still use it to look for slow queries.
+One last note about the Postgres support: It works, but for some logfiles about 50% of all queries gets skipped. We are working on a solution for this. In practice we noticed that when you reduce the sample set by 50%, it actually doesn't skew the results that much. So you can still use RLA to look for slow Postgres queries.
 
 h2. Request-log-analyzer 1.10 release cycle
 
