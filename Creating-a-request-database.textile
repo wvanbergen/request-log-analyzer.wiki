@@ -19,7 +19,7 @@ For the Rails log file format, the following tables are created:
 
 * *processing_lines*: @controller@, @action@, @format@, @ip@, @timestamp@ and @method@.
 * *cache_hit_lines*: <em>no values are parsed for this line type</em>.
-* *failed_lines*: @error@, @message@, @line@, @file@, and @stack_trace@.
+* *failure_lines*: @error@, @message@, @line@, @file@, and @stack_trace@.
 * *completed_lines*: @duration@, @view@, @db@, @status@ and @url@.
 
 h2. Running SQL queries on the database
