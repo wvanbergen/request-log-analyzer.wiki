@@ -10,6 +10,10 @@ h3. Version 1.12.1
 * Travis CI build support (http://travis-ci.org/#!/wvanbergen/request-log-analyzer)
 * Standard error and out are now cleaned up (#107)
 
+h3. Version 1.12.0
+
+* Loading the database console now works again.
+
 h2. Request-log-analyzer 1.11 release cycle
 
 h3. Version 1.11.0
