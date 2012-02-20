@@ -6,7 +6,7 @@ h2. Request-log-analyzer 1.12 release cycle
 
 h3. Version 1.12.1
 
-* Database inserter now working for rails 3: NOTE! This breaks all Rails 2 database inserters.
+* Database inserter now working for ActiveRecord 3: NOTE! The minimal ActiveRecord version required is 3!
 * Travis CI build support (http://travis-ci.org/#!/wvanbergen/request-log-analyzer)
 * Standard error and out are now cleaned up (#107)
 
