@@ -1,6 +1,8 @@
 h2. Master
 
-Nothing yet!
+* Database inserter now working for rails 3: NOTE! This breaks all Rails 2 database inserters.
+* Travis CI build support (http://travis-ci.org/#!/wvanbergen/request-log-analyzer)
+* Standard error and out are now cleaned up (#107)
 
 h2. Request-log-analyzer 1.11 release cycle
 
