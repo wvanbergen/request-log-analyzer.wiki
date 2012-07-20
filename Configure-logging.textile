@@ -21,6 +21,9 @@ There is a command line flag that alters the method r-l-a uses when it detects t
 
 @--assume-correct-order@: Setting this flag will make RLA assume that any detected log order problems are caused by other causes than separate processes writing to the same log file. Set this option if you are sure you correctly setup your logging, as more request information will be retained.
 
+As of version 1.12.1 the assume-correct-order flag has been deprecated. Now please use <br />
+@$ --parse-strategy <strategy> Legal values are 'assume-correct' or 'cautious'.@
+
 h2. Solution for Mongrel: one log file per port 
 
 Add the following code to your @config/environments/production.rb@ file to create a separate log file for every port on which mongrel is active:
@@ -39,6 +42,9 @@ end
 
 You can simply invoke request-log-analyzer on all the files by using a wildcard: <br />
 @$ request-log-analyzer --assume-correct-order log/production.*.log@
+
+As of version 1.12.1 the assume-correct-order flag has been deprecated. Now please use <br />
+@$ request-log-analyzer --parse-strategy assume-correct log/production.*.log@
 
 h2. Solution for multiple machines: Syslogger
 
