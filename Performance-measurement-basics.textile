@@ -28,7 +28,7 @@ These are just some techniques than can be used. The best solution always depend
 
 h2. Other performance analysis tools
 
-Besides analyzing log files, several other useful tools exists to measure and improve the performance of your application. Please contact me if you are ware of other performance analysis tools.
+Besides analyzing log files, several other useful tools exists to measure and improve the performance of your application. Please contact me if you are aware of other performance analysis tools.
 
 h3. Profiling
 
