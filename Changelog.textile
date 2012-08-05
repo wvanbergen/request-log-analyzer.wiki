@@ -4,6 +4,12 @@ h2. Master
 
 h2. Request-log-analyzer 1.12 release cycle
 
+h3. Version 1.12.4
+
+* Fixed version number being off.
+* Rake tasks are now Rails 2 & 3 compatible.
+* Ftools is replaced with fileutils.
+
 h3. Version 1.12.3
 
 * Cleaned up internal API for nices Ruby integration.
