@@ -18,8 +18,10 @@ The contents of my custom file format definition @my_format.rb@ should look some
 class MyFormat < RequestLogAnalyzer::FileFormat::Base
   # Define line types
   line_definition :my_line_type do |line|
+    line.header = "Header"
     line.regexp = /My line looks something like: (.+)/
     line.captures << { :name => :looks_like, :type => :string }
+    line.footer = "Footer"
   end
 
   line_definition :another_line_type do |line| ...
