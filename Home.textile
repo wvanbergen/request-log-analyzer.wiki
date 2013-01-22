@@ -14,6 +14,7 @@ h2. Supported file formats
 | [[Apache access log]] | @--apache-format <format string>@ |
 | [[Amazon S3 access log]] | @--format amazon_s3@ |
 | [[MySQL slow query log]] | @--format mysql@ |
+| [[NGINX log]] | @--format nginx@ |
 | [[PostgreSQL query log]] | @--format postgresql@ |
 | [[Oink log]] | @--format oink@ |
 | [[HAProxy httplog format]] | @--format haproxy@ |
