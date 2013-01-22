@@ -4,6 +4,26 @@ h2. Master
 
 h2. Request-log-analyzer 1.12 release cycle
 
+h3. Version 1.12.8
+
+* Rails 3 routing errors are now reported on.
+
+h3. Version 1.12.7
+
+* Delayed Job 3 format now supported
+
+h3. Version 1.12.6
+
+* Added NGINX support
+* Analyse & Report Rails3 partials
+* Added directories parsing support
+
+h3. Version 1.12.5
+
+* Filename is now displayed in the header of the output
+* Added orderedhash class for Rubinius support
+* Fixed a number of Travis issues
+
 h3. Version 1.12.4
 
 * Fixed version number being off.
