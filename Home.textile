@@ -7,7 +7,7 @@ Designed and written by *Bart ten Brinke* ("github":http://github.com/barttenbri
 h2. Supported file formats
 
 |_. File format |_. Command line option |
-| [[Rails request log]] | @--format rails@, @--format rails3@, or use @--rails-format <format>@ for more parsing options |
+| [[Rails request log]] | @--format rails@, @--format rails3@, or use @--rails-format <format>@ for more parsing options for Rails 2 |
 | [[Merb request log]] | @--format merb@ |
 | "Rack CommonLogger log":http://wiki.github.com/wvanbergen/request-log-analyzer/apache-access-log#rack | @--format rack@ |
 | [[DelayedJob log]] | @--format delayed_job@ |
