@@ -4,6 +4,24 @@ h2. Master
 
 h2. Request-log-analyzer 1.12 release cycle
 
+h3. Version 1.12.11
+* Millisecond measuring units when measurements are under 1 second
+* Added specific class to html report
+* Allow floats for durations when using the %T directive in Apache format
+* Rubinius Fixes 
+
+h3. Version 1.12.10
+* Apache vhost combined now supported
+* Removed old blog from readme
+* S3 format parser more permissive, as it rejected real log files
+* Redid Travis build environment & requirements
+* Added MIT license to gemspec
+
+h3. Version 1.12.9
+* Switched to new NGINX apache default (combined)
+* Enable database testing on Travis
+* Use bundler gem tasks for gemification
+
 h3. Version 1.12.8
 
 * Rails 3 routing errors are now reported on.
