@@ -1,6 +1,6 @@
 The Rails request log is the default file format for request-log-analyzer.
 
-Note: these docs are mostly geared towards Rails 2 log files. For Rails3, use `--format rails3`.
+Note: these docs are mostly geared towards Rails 2 log files. For Rails3, use @--format rails3@.
 
 h2. Specifying log lines to parse
 
@@ -18,7 +18,7 @@ If no @--rails-format@ command line option is given, the parser will use the *pr
 
 h3. All parsable lines
 
-You can also specify the lines to parse yourself using a comma separated list. You can also include set names as mentioned above in this list, e.g.: @--rails_format minimal,failure,rendered@. The following lines types are supported:
+You can also specify the lines to parse yourself using a comma separated list. You can also include set names as mentioned above in this list, e.g.: @--rails-format minimal,failure,rendered@. The following lines types are supported:
 
 |_. Line type |_. Explanation |
 | *processing* | The header line of each request in your log |
