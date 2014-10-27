@@ -15,7 +15,6 @@ h3. Version 1.13.1
 * Catch all errors when using eval (temporary workaround to prevent crashing)
 * Fix Rubinus in Travis config.
 * Enable the sender name and email address to be specified on the command line (Joshua Pettett)
-* 
 
 h3. Version 1.13.0
 * Dropped Ruby 1.8 support
