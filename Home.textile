@@ -55,4 +55,4 @@ h3. Integration with third-party tools
 h2. Additional information
 
  * Check out the [[Development]] page if you want to help out on this project.
- * The [[Changelog]] documents what has changed over the different releases.
+ * CHANGELOG.rdoc documents what has changed over the different releases.
